@@ -11,5 +11,14 @@ dependencies = [
     "python-dotenv>=1.0.1",
 ]
 
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
 # Add a dependency with:  uv add <package>
 # Step 4 augmentations may need one — pypdf, for example.
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
