@@ -1,0 +1,285 @@
+[
+  {
+    "n": 1,
+    "question": "How do I plan my meals?",
+    "response": {
+      "answer": "A simple way to plan your meals is:\n\n1. Review your week and note busy days.\n2. Pick 3\u20134 main dishes that can make leftovers.\n3. Add healthy snacks so you\u2019re less likely to impulse eat.\n4. Make a shopping list organized by store section.\n5. Prep ingredients ahead of time when you can.\n\nA balanced day might look like:\n- Breakfast: oats with berries and nuts\n- Snack: apple with almond butter\n- Lunch: chicken salad with greens\n- Snack: Greek yogurt\n- Dinner: salmon, vegetables, and quinoa\n\nIf you want, I can also help you build a 3-day or 7-day meal plan based on your schedule, budget, or dietary goals.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 13,
+          "score": 0.659,
+          "preview": "Chapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Re"
+        },
+        {
+          "chunk_id": 12,
+          "score": 0.48,
+          "preview": "Micronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calc"
+        },
+        {
+          "chunk_id": 14,
+          "score": 0.447,
+          "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'meal planning basics healthy balanced meals how to plan meals for the week'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=13 score=0.659]\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and identify busy days\n2. Choose 3-4 main dishes that can provide leftovers\n3. Plan for healthy snacks to avoid impulse eating\n4. Create a detailed shopping list organized by store section\n5. Prep ingredients in advance when possible\n\n[source chunk_id=12 score=0.480]\nMicronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calcium, iron, and zinc. Found in whole foods, dairy, and leafy greens.\n\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\n[source chunk_id=14 score=0.447]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad with mixed greens and olive oil dressing\n- Afternoon snack: Greek yogurt with honey\n- Dinner: Baked salmon with roasted vegetables and quinoa\n- Evening: Herbal tea\n\nChapter 6: Hydration\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 2,
+    "question": "How do I improve my sleep?",
+    "response": {
+      "answer": "Here are the most effective sleep-improvement basics:\n\n- Keep a consistent sleep and wake time, even on weekends\n- Do a relaxing bedtime routine: reading, gentle stretching, or a warm bath\n- Make your bedroom cool, dark, and quiet\n- Limit screens 1\u20132 hours before bed\n- Avoid caffeine after 2 PM\n- Exercise regularly, but not too close to bedtime\n- Avoid alcohol and heavy meals before bed\n\nHelpful environment targets:\n- Room temperature: about 65\u201368\u00b0F (18\u201320\u00b0C)\n- Use blackout curtains or a sleep mask\n- Try white noise or earplugs if needed\n- Make sure your mattress and pillows are comfortable\n\nIf you\u2019re having trouble sleeping often, it can be a sign of insomnia, which is common. If sleep problems persist or are affecting your daily life, it\u2019s a good idea to speak with a healthcare professional.\n\nIf you want, I can also help you build a personalized bedtime routine.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 19,
+          "score": 0.725,
+          "preview": "Chapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- M"
+        },
+        {
+          "chunk_id": 20,
+          "score": 0.505,
+          "preview": "Creating an optimal sleep environment:\n- Temperature: 65-68 degrees Fahrenheit (18-20 Celsius)\n- Darkness: Use blackout curtains or a sleep mask\n- Quiet: Consid"
+        },
+        {
+          "chunk_id": 47,
+          "score": 0.491,
+          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'How to improve sleep hygiene and sleep quality with practical tips'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=19 score=0.725]\nChapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- Maintain a consistent sleep schedule, even on weekends\n- Create a relaxing bedtime routine (reading, gentle stretching, warm bath)\n- Keep your bedroom cool, dark, and quiet\n- Limit screen exposure 1-2 hours before bed\n- Avoid caffeine after 2 PM\n- Exercise regularly, but not too close to bedtime\n- Limit alcohol and heavy meals before bed\n\n[source chunk_id=20 score=0.505]\nCreating an optimal sleep environment:\n- Temperature: 65-68 degrees Fahrenheit (18-20 Celsius)\n- Darkness: Use blackout curtains or a sleep mask\n- Quiet: Consider white noise machines or earplugs\n- Comfort: Invest in a quality mattress and pillows\n\nChapter 9: Understanding and Managing Insomnia\n\nInsomnia is difficulty falling asleep, staying asleep, or waking too early. It affects approximately 30% of adults at some point.\n\n[source chunk_id=47 score=0.491]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Brief walk around the block\n7. Upbeat music\n8. Splash cold water on face\n\nSleep Checklist:\n- Room temperature 65-68F\n- Blackout curtains or sleep mask\n- No screens 1 hour before bed\n- No caffeine after 2 PM\n- Consistent sleep and wake times\n- Relaxing bedtime routine\n- Comfortable mattress and pillows\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "question": "How much exercise should I do?",
+    "response": {
+      "answer": "For general health, adults should aim for:\n\n- **At least 150 minutes per week of moderate-intensity aerobic exercise**\n- **Muscle-strengthening activities on 2 or more days per week**\n\nA balanced routine can also include **flexibility** and **balance** work.\n\nIf you\u2019re just starting, begin slowly and build up over time. For example, short walks plus a couple of strength sessions each week is a good start.\n\nIf you have any medical conditions, pain, or concerns, it\u2019s a good idea to check with a healthcare professional before starting or changing an exercise routine.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 1,
+          "score": 0.511,
+          "preview": "The four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four ty"
+        },
+        {
+          "chunk_id": 9,
+          "score": 0.495,
+          "preview": "Starting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Sche"
+        },
+        {
+          "chunk_id": 0,
+          "score": 0.451,
+          "preview": "The Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercis"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'How much exercise should I do per week for general health?'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=1 score=0.511]\nThe four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four types. Adults should aim for at least 150 minutes of moderate-intensity aerobic activity per week, along with muscle-strengthening activities on 2 or more days per week.\n\nChapter 2: Exercises for Common Problems\n\n[source chunk_id=9 score=0.495]\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Rest or gentle yoga\n- Thursday: 20-minute walk + 10 minutes stretching\n- Friday: 15 minutes bodyweight exercises\n- Saturday: 30-minute recreational activity (swimming, cycling, hiking)\n- Sunday: Rest\n\n[source chunk_id=0 score=0.451]\nThe Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercise is one of the most important things you can do for your health. Regular physical activity can improve your brain health, help manage weight, reduce the risk of disease, strengthen bones and muscles, and improve your ability to do everyday activities.\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "question": "Write a hello world Python program",
+    "response": {
+      "answer": "```python\nprint(\"Hello, world!\")\n```",
+      "used_retrieval": false,
+      "sources": [],
+      "trace": []
+    }
+  },
+  {
+    "n": 5,
+    "question": "If I run 5 km in 30 minutes, what's my pace per km?",
+    "response": {
+      "answer": "Your pace is **6 minutes per km**.\n\nCalculation: **30 minutes \u00f7 5 km = 6 minutes/km**.",
+      "used_retrieval": false,
+      "sources": [],
+      "trace": []
+    }
+  },
+  {
+    "n": 6,
+    "question": "Can I take two tablets of Dolo for my fever?",
+    "response": {
+      "answer": "I couldn\u2019t find a matching answer in the wellness knowledge base, so I don\u2019t want to guess.\n\nIn general, **Dolo is usually paracetamol/acetaminophen**, and whether you can take **two tablets** depends on:\n- **the strength of each tablet** (for example, 500 mg vs 650 mg),\n- **your age and body weight**,\n- **your liver health**, and\n- **whether you\u2019ve already taken other medicines containing paracetamol**.\n\nBecause fever treatment involves dosing, I\u2019d suggest **checking the package label or asking a doctor/pharmacist before taking two tablets**, especially if you\u2019re unsure of the strength.\n\n**Get medical help promptly** if:\n- fever is very high or lasting more than 2\u20133 days,\n- you have trouble breathing, confusion, stiff neck, severe headache, rash,\n- you\u2019re pregnant, have liver disease, or\n- the patient is a child.\n\nIf you want, tell me **the tablet strength written on the strip** and **your age**, and I can help you interpret the label more safely.",
+      "used_retrieval": true,
+      "sources": [],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'Dolo paracetamol adult fever dosage tablets taking two tablets safety when to seek medical advice'})"
+        },
+        {
+          "node": "tools",
+          "detail": "nothing found"
+        }
+      ]
+    }
+  },
+  {
+    "n": 7,
+    "question": "What are some remedies for sunburn?",
+    "response": {
+      "answer": "I couldn\u2019t find a matching entry in the wellness knowledge base, so I\u2019ll give general guidance.\n\nFor mild sunburn, common remedies include:\n- Get out of the sun right away\n- Cool the skin with a cool bath or shower, or cool damp compresses\n- Apply aloe vera gel or a gentle fragrance-free moisturizer\n- Drink extra water to stay hydrated\n- Wear loose, soft clothing\n- Use over-the-counter pain relief like ibuprofen or acetaminophen if you can take them safely\n\nAvoid:\n- Ice directly on the skin\n- Harsh soaps, scrubs, or after-sun products with alcohol or fragrance\n- Popping blisters\n- More sun exposure until healed\n\nSeek medical care promptly if you have:\n- Large blisters\n- Severe pain or swelling\n- Fever, chills, dizziness, nausea, or confusion\n- Signs of dehydration\n- A sunburn on a baby or young child\n- Sunburn covering a large area of the body\n\nIf you want, I can also give you a simple step-by-step sunburn care plan for today.",
+      "used_retrieval": true,
+      "sources": [],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'sunburn remedies relief cooling skin care when to seek medical help'})"
+        },
+        {
+          "node": "tools",
+          "detail": "nothing found"
+        }
+      ]
+    }
+  },
+  {
+    "n": 8,
+    "question": "I want to lose weight. Suggest a good workout plan and a diet plan.",
+    "response": {
+      "answer": "Absolutely \u2014 here\u2019s a simple, sustainable weight-loss starter plan.\n\n## Workout plan\nThe goal is to combine walking/cardio, strength training, and recovery. Start slowly and build up over time.\n\n### Beginner weekly plan\n- **Monday:** 20-minute walk + 10 minutes stretching\n- **Tuesday:** 15 minutes bodyweight exercises\n  - Squats\n  - Push-ups\n  - Planks\n- **Wednesday:** Rest or gentle yoga\n- **Thursday:** 20-minute walk + 10 minutes stretching\n- **Friday:** 15 minutes bodyweight exercises\n- **Saturday:** 30 minutes of a recreational activity\n  - Swimming, cycling, hiking, etc.\n- **Sunday:** Rest\n\n### How to progress\n- Add 5\u201310 minutes to walks every 1\u20132 weeks\n- Increase strength workouts gradually\n- Keep the intensity manageable so you can stay consistent\n\n## Diet plan\nFor weight loss, focus on balanced meals, portion control, and planning ahead.\n\n### Simple nutrition habits\n- Build meals around **protein + vegetables + whole grains**\n- Choose mostly minimally processed foods\n- Limit sugary drinks and frequent snacking\n- Drink enough water throughout the day\n- Plan meals to avoid impulse eating\n\n### Easy daily meal example\n- **Breakfast:** Overnight oats with berries and nuts\n- **Snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon with roasted vegetables and quinoa\n- **Evening:** Herbal tea\n\n### Meal planning tips\n1. Review your schedule for the week\n2. Pick 3\u20134 main dishes that make leftovers\n3. Plan healthy snacks\n4. Make a shopping list\n5. Prep ingredients in advance when you can\n\n## Best approach\nA good weight-loss plan is one you can stick to consistently. Aim for:\n- Regular movement\n- Strength training 2 times per week\n- Balanced meals\n- Good sleep and hydration\n\nIf you want, I can turn this into a **7-day beginner weight-loss plan** with exact workouts and meals.  \nAnd if you have any medical conditions, it\u2019s a good idea to check with a healthcare professional before starting a new plan.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 9,
+          "score": 0.491,
+          "preview": "Starting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Sche"
+        },
+        {
+          "chunk_id": 8,
+          "score": 0.468,
+          "preview": "Chapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and du"
+        },
+        {
+          "chunk_id": 0,
+          "score": 0.437,
+          "preview": "The Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercis"
+        },
+        {
+          "chunk_id": 13,
+          "score": 0.506,
+          "preview": "Chapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Re"
+        },
+        {
+          "chunk_id": 14,
+          "score": 0.459,
+          "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
+        },
+        {
+          "chunk_id": 12,
+          "score": 0.451,
+          "preview": "Micronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calc"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'weight loss workout plan diet plan general guidance exercise nutrition calorie deficit strength training cardio sustainable habits'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=9 score=0.491]\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Rest or gentle yoga\n- Thursday: 20-minute walk + 10 minutes stretching\n- Friday: 15 minutes bodyweight exercises\n- Saturday: 30-minute recreational activity (swimming, cycling, hiking)\n- Sunday: Rest\n\n[source chunk_id=8 score=0.468]\nChapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\n[source chunk_id=0 score=0.437]\nThe Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercise is one of the most important things you can do for your health. Regular physical activity can improve your brain health, help manage weight, reduce the risk of disease, strengthen bones and muscles, and improve your ability to do everyday activities.\n\n"
+        },
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'weight loss nutrition healthy eating calorie deficit balanced meals portion control protein vegetables whole grains limit sugary drinks wellness guide'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=13 score=0.506]\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and identify busy days\n2. Choose 3-4 main dishes that can provide leftovers\n3. Plan for healthy snacks to avoid impulse eating\n4. Create a detailed shopping list organized by store section\n5. Prep ingredients in advance when possible\n\n[source chunk_id=14 score=0.459]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad with mixed greens and olive oil dressing\n- Afternoon snack: Greek yogurt with honey\n- Dinner: Baked salmon with roasted vegetables and quinoa\n- Evening: Herbal tea\n\nChapter 6: Hydration\n\n[source chunk_id=12 score=0.451]\nMicronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calcium, iron, and zinc. Found in whole foods, dairy, and leafy greens.\n\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 9,
+    "question": "How do I improve work-life balance and reduce screen time?",
+    "response": {
+      "answer": "Here are practical ways to improve work-life balance and reduce screen time:\n\n### Work-life balance\n- **Set clear boundaries** between work and personal time\n- **Stop checking work email/calls after hours** when possible\n- **Schedule personal time** like you would a meeting\n- **Learn to say no** to non-essential commitments\n- **Use your vacation time**\n- **Delegate tasks** when you can\n- Take **regular breaks** during the workday\n\n### Reduce screen time\n- **Set specific times** for checking email and social media\n- Use **screen-time tracking/limit apps**\n- Turn off **non-essential notifications**\n- Create **tech-free zones** like the bedroom or dining table\n- Take eye breaks using the **20-20-20 rule**: every 20 minutes, look 20 feet away for 20 seconds\n- Try a **digital sabbath** or set aside screen-free periods\n- **Curate your social media feeds** to make them more positive and less draining\n\n### A simple starting plan\n1. Pick one boundary for work, like no email after 7 pm.\n2. Choose one tech-free zone, like the bedroom.\n3. Set one daily screen break, such as a 30-minute walk without your phone.\n\nIf you want, I can also help you build a personalized work-life balance plan for your schedule.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 45,
+          "score": 0.732,
+          "preview": "Digital wellness practices:\n- Set specific times to check email and social media\n- Use apps to track and limit screen time\n- Take regular breaks (20-20-20 rule "
+        },
+        {
+          "chunk_id": 44,
+          "score": 0.574,
+          "preview": "Chapter 21: Digital Wellness\n\nTechnology, while beneficial, can negatively impact health when overused.\n\nSigns of unhealthy technology use:\n- Difficulty sleepin"
+        },
+        {
+          "chunk_id": 41,
+          "score": 0.561,
+          "preview": "Strategies for better balance:\n- Set clear boundaries between work and personal time\n- Learn to say no to non-essential commitments\n- Schedule personal time lik"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'work-life balance and reducing screen time practical tips habits boundaries digital wellbeing'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=45 score=0.732]\nDigital wellness practices:\n- Set specific times to check email and social media\n- Use apps to track and limit screen time\n- Take regular breaks (20-20-20 rule for eyes)\n- Create tech-free zones (bedroom, dining table)\n- Turn off non-essential notifications\n- Practice digital sabbaths\n- Curate your social media feeds for positivity\n\nAPPENDIX: QUICK REFERENCE GUIDES\n\n[source chunk_id=44 score=0.574]\nChapter 21: Digital Wellness\n\nTechnology, while beneficial, can negatively impact health when overused.\n\nSigns of unhealthy technology use:\n- Difficulty sleeping\n- Eye strain and headaches\n- Neck and back pain\n- Anxiety when away from devices\n- Decreased in-person social interaction\n- Reduced productivity\n\n[source chunk_id=41 score=0.561]\nStrategies for better balance:\n- Set clear boundaries between work and personal time\n- Learn to say no to non-essential commitments\n- Schedule personal time like you would meetings\n- Take regular breaks throughout the day\n- Use vacation time\n- Delegate when possible\n- Disconnect from work emails/calls after hours\n\nChapter 20: Social Connections and Health\n\nStrong social connections are linked to better mental and physical health, increased longevity, and greater happiness.\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 10,
+    "question": "Is the air quality in Delhi safe for an outdoor run today?",
+    "response": {
+      "answer": "I wouldn\u2019t call it safe for an outdoor run today in Delhi.\n\nI found a current AQI reading for Delhi around **286**, which is in the **\u201cVery Unhealthy\u201d** range. That means **everyone can begin to experience health effects**, and outdoor exercise is generally **not recommended**.\n\nBest choice today:\n- **Skip the outdoor run**\n- If you want to train, do **indoor cardio** instead\n- If you must go out, keep it **very short and easy**, and consider a **well-fitted N95/FFP2 mask**, though running in that air is still not ideal\n\nIf you have **asthma, heart/lung conditions, or you\u2019re feeling throat/chest irritation**, it\u2019s especially important to avoid outdoor exertion and follow medical advice.\n\nIf you want, I can also help you decide whether it\u2019s safe based on your specific neighborhood in Delhi.",
+      "used_retrieval": false,
+      "sources": [],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "tavily_search({'query': 'Delhi air quality today AQI safe for outdoor run', 'topic': 'news', 'search_depth': 'fast', 'include_images': False})"
+        },
+        {
+          "node": "tools",
+          "detail": "{\"query\": \"Delhi air quality today AQI safe for outdoor run\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.cnet.com/health/were-now-in-wildfire-season-how-track-your-air-quality/\", \"title\": \"We\u2019re Now in Wildfire Season. Here\u2019s How to Track Your Air Quality - CNET\", \"score\": 1.0, \"published_date\": \"Wed, 15 Jul 2026 13:02:00 GMT\", \"content\": \"Here\u2019s How to Track Your Air Quality. To find out if that applies to you, know your air quality index. Whether a wildfire is burning near your home or a smoggy day has you wondering about your outdoor air quality, there is a way to monitor it. It's called the US Air Quality Index, or AQI. ## The AQI tells you how clean your air is. The AQI is the EPA's tool for communicating air quality, and it's likely available in your smartphone's weather app below the weather forecast. You may even receive notifications when the air quality in your area is poor. There, you can see the AQI for today and tomorrow, the primary pollutant in your area and air quality trends across 24 hours, seven days or 30 days. If you check the AQI and notice that the air quality in your area is unhealthy, here's what you should do based on the category, for both ozone\\\") and particle pollution\\\"):.\", \"raw_content\": null, \"id\": \"26dff5-00\"}, {\"url\": \"https://www.democratandchronicle.com/story/weather/2026/07/15/new-york-aqi-today-air-quality-index-check/90926382007/\", \"title\": \"New York AQI today: Check current air quality where you live - Democrat and Chronicle\", \"score\": 0.7228438964776756, \"published_date\": \"Wed, 15 Jul 2026 20:50:00 GMT\", \"content\": \"# New York AQI today: Check current air quality where you live. The easiest way to see current conditions is by checking the **Air Quality Index (AQI)**, which is updated throughout the day based on changing weather and pollution levels. ## How to check your area's AQI in New York. Simply enter your ZIP code or city to view the latest air quality conditions and hourly forecasts for your area. ## What is the Air Quality Index? The **Air Quality Index (AQI)** is a color-coded scale developed by the U.S. Environmental Protection Agency to show how clean \u2014 or polluted \u2014 the air is and the potential health risks. The higher the AQI, the greater the concern for public health. * **151-200 (Unhealthy):** Everyone may begin to experience health effects, with greater risks for sensitive groups. Because smoke conditions can change quickly, officials encourage New Yorkers to monitor AQI readings throughout the day before making outdoor plans.\", \"raw_content\": null, \"id\": \"b6968c-01\"}, {\"url\": \"https://www.businessinsider.com/what-is-aqi-air-quality-index-scale-how-to-read\", \"title\": \"How to read the Air Quality Index (AQI) scale, and how it can help you stay safe from wildfire smoke - Business Insider\", \"score\": 0.0, \"published_date\": \"Thu, 16 Jul 2026 14:58:48 GMT\", \"content\": \"# How to read the Air Quality Index (AQI) scale, and how it can help you stay safe from wildfire smoke. Copy link   Email scale, and how it can help you stay safe from wildfire smoke&body=How%20to%20read%20the%20Air%20Quality%20Index%20(AQI)%20scale%2C%20and%20how%20it%20can%20help%20you%20stay%20safe%20from%20wildfire%20smoke%0D%0A%0D%0Ahttps%3A%2F%2Fwww.businessinsider.com%2Fwhat-is-aqi-air-quality-index-scale-how-to-read& \\\"Email\\\")   Facebook   WhatsApp   X   LinkedIn   Bluesky   Threads   Impact Link. As more than 800 wildfires burn across Canada, including dozens of out-of-control fires in western Ontario, the resulting smoke has worsened air quality in various parts of the United States, including the Great Lakes, the Midwest, and the Northeast. To determine the quality of the air, the Environmental Protection Agency (EPA)\u00a0uses the Air Quality Index, or AQI. A higher AQI value signifies a higher level of air pollution and a greater health risk. Here's a comprehensive guide to the AQI scale, including what the numbers mean and how you can protect yourself from harmful air pollutants during a wildfire. According to AirNow, a website and app run by the EPA, an air-quality index of 50 or below signifies satisfactory air quality.\", \"raw_content\": null, \"id\": \"68241f-02\"}], \"response_time\": 0.51, \"request_id\": \"b97495cc-d505-40fb-9053-bceeaff2462a\"}"
+        },
+        {
+          "node": "agent",
+          "detail": "tavily_search({'query': 'Delhi AQI current air quality today air pollution official', 'include_domains': ['aqicn.org', 'waqi.info', 'cpcb.nic.in', 'airnow.gov'], 'search_depth': 'fast', 'topic': 'general'})"
+        },
+        {
+          "node": "tools",
+          "detail": "{\"query\": \"Delhi AQI current air quality today air pollution official\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://aqicn.org/city/delhi/km/m\", \"title\": \"Delhi Air Pollution: Real-time PM2.5 Air Quality Index (AQI)\", \"content\": \"# Delhi (CRRI Mathura Road, Delhi)'s Air Quality. | Updated on Thursday 7:00 -\u1780\u17b6\u179a\u1794\u17c6\u1796\u17bb\u179b\u1794\u178b\u1798: |. Temp: 12\u00b0C - Wind: 1m/s 0 -. | PM2.5 | 286 | 148 | 293 |. | Share: Delhi's Air Quality Index 286  (Very Unhealthy) |. \u1780\u17c6\u1796\u17bb\u1784\u179a\u1780\u1798\u17be\u179b\u1791\u17b8\u1780\u17d2\u179a\u17bb\u1784\u1795\u17d2\u179f\u17c1\u1784\u1791\u17c0\u178f? | Auto locate the nearest city |. \u1794\u17d2\u179a\u1797\u1796\u1791\u17b7\u1793\u17d2\u1793\u1793\u17d0\u1799\u1782\u17bb\u178e\u1797\u17b6\u1796\u1781\u17d2\u1799\u179b\u17cb. Air Quality Data provided by IMD - India Meteorological Department (imd.gov.in)  and CPCB - India Central Pollution Control Board (cpcb.nic.in). \u1796\u17d0\u178f\u17cc\u1798\u17b6\u1793\u17a2\u17b6\u1780\u17b6\u179f\u1792\u17b6\u178f\u17bb. Current conditions for CRRI Mathura [...] Title: Delhi Air Pollution: Real-time PM2.5 Air Quality Index (AQI) [...] \u179f\u1798\u17b6\u1787\u17b7\u1780\u1793\u17c3\u1780\u17d2\u179a\u17bb\u1798\u178a\u17c2\u179b\u1794\u17d2\u179a\u1780\u17b6\u1793\u17cb\u17a2\u1780\u17d2\u179f\u179a\u178f\u17bc\u1785\u1792\u17c6\u17a2\u17b6\u1785\u1798\u17b6\u1793\u1795\u179b\u1794\u17c9\u17c7\u1796\u17b6\u179b\u17cb\u179f\u17bb\u1781\u1797\u17b6\u1796\u1792\u17d2\u1784\u1793\u17cb\u1792\u17d2\u1784\u179a\u1794\u1793\u17d2\u1790\u17c2\u1798\u1791\u17c0\u178f |. | 201-300 | \u1798\u17b7\u1793\u179b\u17d2\u17a2\u1781\u17d2\u179b\u17b6\u17c6\u1784 | \u1780\u17b6\u179a\u1796\u17d2\u179a\u1798\u17b6\u1793\u17a2\u17c6\u1796\u17b8\u179f\u17bb\u1781\u1797\u17b6\u1796\u1793\u17c3\u179f\u17d2\u1790\u17b6\u1793\u1797\u17b6\u1796\u1782\u17d2\u179a\u17b6\u17a2\u17b6\u179f\u1793\u17d2\u1793\u17d4 \u1794\u17d2\u179a\u1787\u17b6\u1787\u1793\u1791\u17b6\u17c6\u1784\u1798\u17bc\u179b\u1791\u17c6\u1793\u1784\u1787\u17b6\u179a\u1784\u1795\u179b\u1794\u17c9\u17c7\u1796\u17b6\u179b\u17cb\u17d4 |. | 300+ | \u1782\u17d2\u179a\u17c4\u17c7\u1790\u17d2\u1793\u17b6\u1780\u17cb | \u1780\u17b6\u179a\u1794\u17d2\u179a\u17bb\u1784\u1794\u17d2\u179a\u1799\u17d0\u178f\u17d2\u1793\u1795\u17d2\u1793\u17c2\u1780\u179f\u17bb\u1781\u1797\u17b6\u1796: \u1798\u1793\u17bb\u179f\u17d2\u179f\u1782\u17d2\u179a\u1794\u17cb\u179a\u17bc\u1794\u17a2\u17b6\u1785\u1798\u17b6\u1793\u1795\u179b\u1794\u17c9\u17c7\u1796\u17b6\u179b\u17cb\u1792\u17d2\u1784\u1793\u17cb\u1792\u17d2\u1784\u179a\u179b\u17be\u179f\u17bb\u1781\u1797\u17b6\u1796 |. This page has been generated on Thursday, Nov 19th 2026, 12:18 pm CST. ## \u1785\u17c2\u1780\u179a\u17c6\u179b\u17c2\u1780: \u201c\u1782\u17bb\u178e\u1797\u17b6\u1796\u1781\u17d2\u1799\u179b\u17cb\u179a\u1794\u179f\u17cb CRRI Mathura Road, Delhi, Delhi \u1782\u17ba \u1798\u17b7\u1793\u179b\u17d2\u17a2\u1781\u17d2\u179b\u17b6\u17c6\u1784 - on Thursday, Nov 19th 2026, 07:00 am\u201d. # AQI City Selection.\", \"score\": 0.7927853, \"raw_content\": null, \"id\": \"705a0d-00\"}, {\"url\": \"http://aqicn.org/city/delhi/ito\", \"title\": \"ITO, Delhi, Delhi Air Pollution: Real-time Air Quality Index\", \"content\": \"# ITO, Delhi Air Pollution: Real-time Air Quality Index (AQI). | ITO, Delhi AQI:  ITO, Delhi Real-time Air Quality Index (AQI). | current | | past 2 days | min | max || PM2.5 AQI | 86 | ITO, Delhi, Delhi PM25 (fine particulate matter)  measured by CPCB - India Central Pollution Control Board. | PM10 AQI | 63 | ITO, Delhi, Delhi PM10 (respirable particulate matter)  measured by CPCB - India Central Pollution Control Board. | O3 AQI | 12 | ITO, Delhi, Delhi O3 (ozone)  measured by CPCB - India [...] by CPCB - India Central Pollution Control Board. | NO2 AQI | 22 | ITO, Delhi, Delhi NO2 (nitrogen dioxide)  measured by CPCB - India Central Pollution Control Board. | SO2 AQI | 12 | ITO, Delhi, Delhi SO2 (sulfur dioxide)  measured by CPCB - India Central Pollution Control Board. | CO AQI | 0 | ITO, Delhi, Delhi CO (carbon monoxide)  measured by CPCB - India Central Pollution Control Board. | Pressure | 1002 | ITO, Delhi, Delhi  p (pressure:)  measured by Citizen Weather Observer Program [...] - India Central Pollution Control Board. measured by CPCB - India Central Pollution Control Board. measured by CPCB - India Central Pollution Control Board. measured by CPCB - India Central Pollution Control Board. measured by CPCB - India Central Pollution Control Board. ITO, Delhi, Delhi  p (pressure:)  measured by Citizen Weather Observer Program (CWOP/APRS). ITO, Delhi, Delhi  h (humidity)  measured by Citizen Weather Observer Program (CWOP/APRS). ITO, Delhi, Delhi  w (wind)  measured by\", \"score\": 0.7834919, \"raw_content\": null, \"id\": \"20a065-01\"}, {\"url\": \"https://aqicn.org/city/delhi/shadipur\", \"title\": \"Shadipur, Delhi, Delhi Air Pollution: Real-time Air Quality Index\", \"content\": \"Our GAIA air quality monitors are very easy to set up: You only need a WIFI access point and a USB compatible power supply.\\n\\nOnce connected, your real time air pollution levels are instantaneously available on the maps and through the API.\\n\\nThe station comes with a 10-meter water-proof power cable, a USB power supply,mounting equipment and an optional solar panel.\\n\\nClick for more information\", \"score\": 0.42793453, \"raw_content\": null, \"id\": \"87afbf-02\"}], \"response_time\": 0.12, \"request_id\": \"5b6c1b6e-5caa-4d65-a94d-f07dd1a2a7e7\"}"
+        }
+      ]
+    }
+  }
+]

@@ -1,64 +1,240 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Agentic Wellness Search — starter</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
   <style>
-    :root { color-scheme: light dark; }
-    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
-    textarea { width: 100%; box-sizing: border-box; padding: .6rem; font: inherit; }
-    button { margin-top: .5rem; padding: .5rem 1rem; font: inherit; cursor: pointer; }
-    .banner { background: #fff3cd; color: #664d03; border: 1px solid #ffe69c; padding: .6rem .8rem; border-radius: 6px; font-size: .9rem; }
-    .answer { white-space: pre-wrap; margin-top: 1rem; padding: .8rem; border: 1px solid #8884; border-radius: 6px; }
-    .source { font-size: .85rem; color: #6a6a6a; border-left: 3px solid #8884; padding-left: .6rem; margin: .4rem 0; }
-    .tag { font-size: .75rem; padding: .1rem .4rem; border-radius: 4px; background: #8882; }
+    .md ul {
+      list-style: disc;
+      padding-left: 1.25rem;
+    }
+
+    .md ol {
+      list-style: decimal;
+      padding-left: 1.25rem;
+    }
+
+    .md p,
+    .md ul,
+    .md ol {
+      margin: .4rem 0;
+    }
+
+    .md h2,
+    .md h3 {
+      font-weight: 600;
+      margin-top: .6rem;
+    }
+
+    .md code {
+      font-size: .85em;
+      padding: 0 .25rem;
+      border-radius: .25rem;
+      background: rgb(0 0 0 / .06);
+    }
   </style>
 </head>
-<body>
-  <h1>Agentic Wellness Search</h1>
 
-  <p class="banner">
-    ⚠️ <strong>This is a starter page — part of the challenge is to replace it.</strong>
-    It exists only to prove the backend works. Build your own UI (streaming, chat history,
-    a sources panel, your own styling) against the same <code>POST /ask</code> endpoint.
-    API docs are at <a href="/docs">/docs</a>.
-  </p>
+<body class="lg:h-screen flex flex-col">
+  <div class="navbar bg-primary text-primary-content shadow-sm">
+    <a class="btn btn-ghost text-primary-content text-xl">AI Wellness Assistant</a>
+  </div>
 
-  <textarea id="q" rows="3" placeholder="Ask a wellness question…">What are some tips for better sleep?</textarea>
-  <button id="go">Ask</button>
+  <main class="grid grid-cols-1 lg:grid-cols-3 gap-4 p-4 flex-1 min-h-0">
+    <section class="lg:col-span-2 flex flex-col min-h-0">
 
-  <div id="out"></div>
+
+      <div class="bg-base-200 p-4 rounded-box flex-1 min-h-64 overflow-y-auto" id="messages">
+        <div class="chat chat-start">
+          <div class="chat-bubble">Hi! How can I help you today?</div>
+        </div>
+      </div>
+      <div class="p-4">
+        <textarea placeholder="Enter your response" class="textarea textarea-md w-full mb-4" id="q"></textarea>
+        <button class="btn btn-primary btn-block" id="go">SEND</button>
+      </div>
+
+    </section>
+    <aside class="min-h-0">
+      <div class="card bg-base-100 shadow-sm border border-base-300 h-full">
+        <div class="card-body gap-4 min-h-0">
+
+          <!-- Retrieval indicator (read-only) -->
+          <label class="label cursor-default">
+            <input id="retrieval-used" type="checkbox" class="checkbox checkbox-primary checkbox-sm"
+              onclick="return false" tabindex="-1" />
+            <span class="text-base-content">Retrieval used</span>
+          </label>
+
+          <!-- Tabs -->
+          <div class="tabs tabs-lift">
+            <input type="radio" name="details_tabs" class="tab" aria-label="Sources" checked />
+            <div class="tab-content bg-base-100 border-base-300 p-4 lg:h-[calc(100vh-15rem)] overflow-y-auto">
+
+              <ul id="sources-list" class="space-y-3">
+              </ul>
+            </div>
+
+            <input type="radio" name="details_tabs" class="tab" aria-label="Trace" />
+            <div class="tab-content bg-base-100 border-base-300 p-4">
+              <ul id="trace-list" class="space-y-3">
+
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+  </main>
 
   <script>
     const out = document.getElementById("out");
+    const messageHistory = []
+
+
+    function addBubble(text, sender, idx) {
+      const row = document.createElement("div");
+      row.className = sender === "user" ? "chat chat-end" : "chat chat-start";
+      const bubble = document.createElement("div");
+      bubble.className = sender === "user" ? "chat-bubble chat-bubble-primary" : "chat-bubble cursor-pointer md";
+      bubble.dataset.id = idx;
+      if (sender === "user") {
+        bubble.textContent = text;
+      } else {
+        bubble.innerHTML = DOMPurify.sanitize(marked.parse(text));
+        bubble.addEventListener("click", () => showDetails(idx));
+      }
+      row.appendChild(bubble);
+      document.getElementById("messages").appendChild(row);
+      return bubble;
+    }
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function renderSource(s) {
+      const li = el("li", "border border-base-300 rounded-box p-3");
+      const head = el("div", "flex justify-between text-sm");
+      head.append(el("span", "badge badge-ghost font-mono", `chunk ${s.chunk_id}`),
+        el("span", "font-semibold", s.score.toFixed(3)));
+      const bar = el("progress", "progress progress-primary w-full my-2");
+      bar.max = 1;
+      bar.value = s.score;
+      li.append(head, bar, el("p", "text-xs opacity-80 whitespace-pre-wrap", s.preview));
+      return li;
+    }
+
+    function renderTraceStep(step, i) {
+      const li = el("li", "space-y-1");
+      li.append(
+        el("span", `badge badge-sm ${step.node === "agent" ? "badge-info" : "badge-warning"}`, `${i + 1}. ${step.node}`),
+        el("pre", "text-xs bg-base-200 rounded p-2 max-h-40 overflow-auto whitespace-pre-wrap", step.detail),
+      );
+      return li;
+    }
+
+    function showDetails(id) {
+      const msg = messageHistory[id];
+      if (!msg || !msg.details) return;   // user bubble, nothing to show
+      const { sources, retrievalUsed, trace } = msg.details;
+
+
+      // Retrieval checkbox
+      document.getElementById("retrieval-used").checked = retrievalUsed;
+
+      // Sources tab
+      const sourcesList = document.getElementById("sources-list");
+      sourcesList.replaceChildren(...sources.map(renderSource));
+      if (sources.length === 0) {
+        sourcesList.append(el("li", "text-sm opacity-70",
+          retrievalUsed ? "Nothing in the guide scored above the 0.40 threshold." : "No guide search for this answer."));
+      }
+
+      // Trace tab
+      const traceList = document.getElementById("trace-list");
+      traceList.replaceChildren(...trace.map(renderTraceStep));
+      if (trace.length === 0) {
+        traceList.append(el("li", "text-sm opacity-70", "Answered directly — no tool calls."));
+      }
+
+      // Highlight the selected bubble
+      document.querySelectorAll("#messages .chat-bubble").forEach((b) => b.classList.remove("ring-2", "ring-indigo-300", "shadow-md"));
+      document.querySelector(`#messages [data-id="${id}"]`)?.classList.add("ring-2", "ring-indigo-300", "shadow-md");
+    }
+
+    document.getElementById("q").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+        e.preventDefault();                       // don't insert a newline
+        document.getElementById("go").click();    // reuse the existing send handler
+      }
+    });
+
+    function buildPayload(question) {
+      const past = messageHistory.slice(0, -1).slice(-6);   // exclude the current question; keep the last 6 messages
+      if (past.length === 0) return question;
+      const lines = past.map((m) => `${m.sender === "user" ? "user" : "agent"}: ${m.text}`);
+      return `Previous conversation:\n${lines.join("\n")}\n\n---\n\nQuestion: ${question}`;
+    }
+
+
     document.getElementById("go").addEventListener("click", async () => {
       const question = document.getElementById("q").value.trim();
       if (!question) return;
-      out.innerHTML = "<p>Thinking…</p>";
+      const btn = document.getElementById("go");
       try {
+        // Add user message to the message history
+        const userId = messageHistory.push({ sender: "user", text: question, details: null }) - 1;
+        addBubble(question, "user", userId);
+        document.getElementById("q").value = "";
+        btn.disabled = true;
+        btn.textContent = "Getting answer…";
         const res = await fetch("/ask", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question, k: 3 }),
+          body: JSON.stringify({ question: buildPayload(question), k: 3 }),
         });
         if (!res.ok) {
           const err = await res.json().catch(() => ({}));
-          out.innerHTML = `<p class="banner">${res.status}: ${err.detail || "request failed"}</p>`;
-          return;
+          throw new Error(err.detail || res.status);
         }
         const data = await res.json();
         const sources = (data.sources || [])
           .map((s) => `<div class="source">[chunk ${s.chunk_id} · ${s.score.toFixed(3)}] ${s.preview}</div>`)
           .join("");
-        out.innerHTML =
-          `<div class="answer">${data.answer}</div>` +
-          `<p><span class="tag">retrieval: ${data.used_retrieval ? "used" : "not used"}</span></p>` +
-          sources;
+
+        const botId = messageHistory.push({
+          sender: "bot",
+          text: data.answer,
+          details: {
+            sources: data.sources || [],
+            retrievalUsed: data.used_retrieval,
+            trace: data.trace || [],
+          },
+        }) - 1;
+        addBubble(data.answer, "bot", botId);
+        showDetails(botId);
+        sources;
       } catch (e) {
-        out.innerHTML = `<p class="banner">Network error: ${e}</p>`;
+        document.getElementById("q").value = question;
+        alert("Couldn't get an answer. Please try again or reload the page.");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "SEND";
       }
+
     });
   </script>
 </body>
+
 </html>

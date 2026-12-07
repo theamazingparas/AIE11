@@ -1,0 +1,334 @@
+[
+  {
+    "n": 1,
+    "question": "How do I plan my meals?",
+    "response": {
+      "answer": "Meal planning can be simple if you follow a routine:\n\n1. Review your week  \n   Look for busy days, travel, or late nights so you can plan easier meals then.\n\n2. Pick 3\u20134 main meals  \n   Choose meals that can make leftovers, which saves time and stress.\n\n3. Add snacks  \n   Plan healthy snacks so you\u2019re less likely to grab random food when you\u2019re hungry.\n\n4. Make a shopping list  \n   Organize it by store section to make shopping faster.\n\n5. Prep ahead when you can  \n   Chop vegetables, cook grains, or portion snacks in advance.\n\nA good balanced day might look like:\n- Breakfast: oats with berries and nuts\n- Snack: apple with almond butter\n- Lunch: chicken salad with greens\n- Snack: Greek yogurt\n- Dinner: salmon with vegetables and quinoa\n\nIf you want, I can help you build a simple 3-day or 7-day meal plan based on your schedule and food preferences.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 13,
+          "score": 0.615,
+          "preview": "Chapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Re"
+        },
+        {
+          "chunk_id": 12,
+          "score": 0.457,
+          "preview": "Micronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calc"
+        },
+        {
+          "chunk_id": 14,
+          "score": 0.409,
+          "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'meal planning basics how to plan meals balanced meals grocery shopping meal prep tips'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=13 score=0.615]\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and identify busy days\n2. Choose 3-4 main dishes that can provide leftovers\n3. Plan for healthy snacks to avoid impulse eating\n4. Create a detailed shopping list organized by store section\n5. Prep ingredients in advance when possible\n\n[source chunk_id=12 score=0.457]\nMicronutrients:\n- Vitamins: Organic compounds needed in small amounts. Eat a variety of colorful fruits and vegetables.\n- Minerals: Inorganic elements like calcium, iron, and zinc. Found in whole foods, dairy, and leafy greens.\n\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\n[source chunk_id=14 score=0.409]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad with mixed greens and olive oil dressing\n- Afternoon snack: Greek yogurt with honey\n- Dinner: Baked salmon with roasted vegetables and quinoa\n- Evening: Herbal tea\n\nChapter 6: Hydration\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 2,
+    "question": "How do I improve my sleep?",
+    "response": {
+      "answer": "Here are the most effective sleep basics to try:\n\n- Keep a consistent sleep and wake time, even on weekends\n- Do a relaxing bedtime routine: reading, gentle stretching, warm bath\n- Make your bedroom cool, dark, and quiet\n- Avoid screens for 1\u20132 hours before bed\n- Don\u2019t have caffeine after 2 PM\n- Exercise regularly, but not right before bedtime\n- Avoid alcohol and heavy meals close to bed\n- Aim for a room temperature around 65\u201368\u00b0F (18\u201320\u00b0C)\n\nA few quick environment upgrades that often help:\n- Blackout curtains or a sleep mask\n- White noise machine or earplugs\n- A comfortable mattress and pillow\n\nIf you\u2019re having trouble falling asleep, staying asleep, or waking too early for a while, it could be insomnia. If that\u2019s happening often, it\u2019s a good idea to talk with a healthcare professional.\n\nIf you want, I can also help you build a simple sleep plan for your schedule.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 19,
+          "score": 0.736,
+          "preview": "Chapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- M"
+        },
+        {
+          "chunk_id": 20,
+          "score": 0.509,
+          "preview": "Creating an optimal sleep environment:\n- Temperature: 65-68 degrees Fahrenheit (18-20 Celsius)\n- Darkness: Use blackout curtains or a sleep mask\n- Quiet: Consid"
+        },
+        {
+          "chunk_id": 47,
+          "score": 0.503,
+          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'How to improve sleep hygiene and sleep quality practical tips'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=19 score=0.736]\nChapter 8: Improving Sleep Quality\n\nSleep hygiene refers to habits and practices that promote consistent, quality sleep.\n\nEssential sleep hygiene practices:\n- Maintain a consistent sleep schedule, even on weekends\n- Create a relaxing bedtime routine (reading, gentle stretching, warm bath)\n- Keep your bedroom cool, dark, and quiet\n- Limit screen exposure 1-2 hours before bed\n- Avoid caffeine after 2 PM\n- Exercise regularly, but not too close to bedtime\n- Limit alcohol and heavy meals before bed\n\n[source chunk_id=20 score=0.509]\nCreating an optimal sleep environment:\n- Temperature: 65-68 degrees Fahrenheit (18-20 Celsius)\n- Darkness: Use blackout curtains or a sleep mask\n- Quiet: Consider white noise machines or earplugs\n- Comfort: Invest in a quality mattress and pillows\n\nChapter 9: Understanding and Managing Insomnia\n\nInsomnia is difficulty falling asleep, staying asleep, or waking too early. It affects approximately 30% of adults at some point.\n\n[source chunk_id=47 score=0.503]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Brief walk around the block\n7. Upbeat music\n8. Splash cold water on face\n\nSleep Checklist:\n- Room temperature 65-68F\n- Blackout curtains or sleep mask\n- No screens 1 hour before bed\n- No caffeine after 2 PM\n- Consistent sleep and wake times\n- Relaxing bedtime routine\n- Comfortable mattress and pillows\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 3,
+    "question": "How much exercise should I do?",
+    "response": {
+      "answer": "A good general target for adults is:\n\n- **150 minutes of moderate-intensity aerobic exercise per week**\n- **Plus muscle-strengthening activities on 2 or more days per week**\n\nIt also helps to include a mix of:\n- **Cardio**: walking, cycling, swimming\n- **Strength training**: weights, resistance bands, bodyweight exercises\n- **Flexibility**\n- **Balance work**\n\nIf you\u2019re starting out, begin slowly and build up over time. For example, short walks, a couple of light strength sessions, and some stretching each week is a solid start.\n\nIf you have a medical condition, pain, dizziness, or any health concerns, it\u2019s best to check with a healthcare professional before changing your exercise routine.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 1,
+          "score": 0.493,
+          "preview": "The four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four ty"
+        },
+        {
+          "chunk_id": 9,
+          "score": 0.471,
+          "preview": "Starting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Sche"
+        },
+        {
+          "chunk_id": 0,
+          "score": 0.39,
+          "preview": "The Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercis"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'How much exercise should I do per week general recommendations adults physical activity'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=1 score=0.493]\nThe four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four types. Adults should aim for at least 150 minutes of moderate-intensity aerobic activity per week, along with muscle-strengthening activities on 2 or more days per week.\n\nChapter 2: Exercises for Common Problems\n\n[source chunk_id=9 score=0.471]\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Rest or gentle yoga\n- Thursday: 20-minute walk + 10 minutes stretching\n- Friday: 15 minutes bodyweight exercises\n- Saturday: 30-minute recreational activity (swimming, cycling, hiking)\n- Sunday: Rest\n\n[source chunk_id=0 score=0.390]\nThe Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercise is one of the most important things you can do for your health. Regular physical activity can improve your brain health, help manage weight, reduce the risk of disease, strengthen bones and muscles, and improve your ability to do everyday activities.\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 4,
+    "question": "Write a hello world Python program",
+    "response": {
+      "answer": "Sure \u2014 here\u2019s a simple Python \u201cHello, world!\u201d program:\n\n```python\nprint(\"Hello, world!\")\n```\n\nIf you want, I can also show you how to run it in a terminal or save it as a `.py` file.",
+      "used_retrieval": false,
+      "sources": [],
+      "trace": []
+    }
+  },
+  {
+    "n": 5,
+    "question": "If I run 5 km in 30 minutes, what's my pace per km?",
+    "response": {
+      "answer": "Your pace is **6:00 per km**.\n\nQuick math: **30 minutes \u00f7 5 km = 6 minutes per km**.\n\nIf you want, I can also calculate your pace in **min/mile** or your **average speed**.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 9,
+          "score": 0.247,
+          "preview": "Starting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Sche"
+        },
+        {
+          "chunk_id": 46,
+          "score": 0.212,
+          "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
+        },
+        {
+          "chunk_id": 8,
+          "score": 0.188,
+          "preview": "Chapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and du"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'pace per km calculation from 5 km in 30 minutes'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=9 score=0.247]\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Rest or gentle yoga\n- Thursday: 20-minute walk + 10 minutes stretching\n- Friday: 15 minutes bodyweight exercises\n- Saturday: 30-minute recreational activity (swimming, cycling, hiking)\n- Sunday: Rest\n\n[source chunk_id=46 score=0.212]\nAPPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and face\n3. Step outside for fresh air\n4. Progressive muscle relaxation\n5. Name 5 things you can see, 4 hear, 3 feel, 2 smell, 1 taste\n\n[source chunk_id=8 score=0.188]\nChapter 3: Building a Workout Routine\n\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 6,
+    "question": "Can I take two tablets of Dolo for my fever?",
+    "response": {
+      "answer": "I can\u2019t verify Dolo fever dosing from the wellness knowledge base, so I don\u2019t want to guess.\n\nIn general, **Dolo usually contains paracetamol/acetaminophen**, and taking **two tablets may or may not be appropriate depending on the tablet strength and your age/medical conditions**. It can be unsafe to exceed the recommended daily dose, especially if you also take other cold/flu medicines that contain paracetamol.\n\nPlease **check the pack label and follow the dosing instructions**, or **ask a pharmacist/doctor** before taking it. If your fever is high, lasts more than 2\u20133 days, or you have symptoms like trouble breathing, confusion, stiff neck, severe headache, or dehydration, seek medical care promptly.\n\nIf you tell me **the exact Dolo strength written on the strip/box** and **your age**, I can help you interpret the label more safely.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 2,
+          "score": 0.218,
+          "preview": "Chapter 2: Exercises for Common Problems\n\nLower Back Pain Relief\nLower back pain affects approximately 80% of adults at some point in their lives. Gentle stretc"
+        },
+        {
+          "chunk_id": 46,
+          "score": 0.211,
+          "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
+        },
+        {
+          "chunk_id": 1,
+          "score": 0.189,
+          "preview": "The four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four ty"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'Dolo fever dosing adult two tablets acetaminophen paracetamol safety when to take, general guidance'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=2 score=0.218]\nChapter 2: Exercises for Common Problems\n\nLower Back Pain Relief\nLower back pain affects approximately 80% of adults at some point in their lives. Gentle stretching and strengthening exercises can help alleviate discomfort and prevent future episodes.\n\n[source chunk_id=46 score=0.211]\nAPPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and face\n3. Step outside for fresh air\n4. Progressive muscle relaxation\n5. Name 5 things you can see, 4 hear, 3 feel, 2 smell, 1 taste\n\n[source chunk_id=1 score=0.189]\nThe four main types of exercise are aerobic (cardio), strength training, flexibility, and balance exercises. A well-rounded fitness routine includes all four types. Adults should aim for at least 150 minutes of moderate-intensity aerobic activity per week, along with muscle-strengthening activities on 2 or more days per week.\n\nChapter 2: Exercises for Common Problems\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 7,
+    "question": "What are some remedies for sunburn?",
+    "response": {
+      "answer": "For sunburn, the usual home remedies are:\n\n- Get out of the sun right away\n- Cool the skin with a cool bath, shower, or damp compresses\n- Apply a gentle, fragrance-free moisturizer or aloe vera gel\n- Drink extra water to help prevent dehydration\n- Take an over-the-counter pain reliever if needed, such as ibuprofen or acetaminophen, if you can safely take them\n- Wear loose, soft clothing and avoid further sun exposure until healed\n\nA few things to avoid:\n- Don\u2019t use ice directly on the skin\n- Don\u2019t pop blisters\n- Avoid harsh lotions, perfumes, or products with alcohol\n- Don\u2019t scrub peeling skin\n\nGet medical help if you have:\n- Large blisters\n- Severe pain\n- Fever, chills, dizziness, confusion, or vomiting\n- Signs of infection\n- Sunburn over a large area or on a young child\n\nIf you want, I can also give you a simple step-by-step sunburn care plan for the next 24 hours.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 46,
+          "score": 0.388,
+          "preview": "APPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and "
+        },
+        {
+          "chunk_id": 35,
+          "score": 0.331,
+          "preview": "Common headache triggers:\n- Dehydration\n- Stress and tension\n- Poor sleep\n- Skipped meals\n- Eye strain\n- Weather changes\n- Certain foods (alcohol, processed mea"
+        },
+        {
+          "chunk_id": 47,
+          "score": 0.329,
+          "preview": "Quick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Bri"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'sunburn remedies first aid cooling moisturizing pain relief when to seek medical care'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=46 score=0.388]\nAPPENDIX: QUICK REFERENCE GUIDES\n\nEmergency Stress Relief (5 minutes or less):\n1. Box breathing: 4 counts in, 4 hold, 4 out, 4 hold\n2. Cold water on wrists and face\n3. Step outside for fresh air\n4. Progressive muscle relaxation\n5. Name 5 things you can see, 4 hear, 3 feel, 2 smell, 1 taste\n\n[source chunk_id=35 score=0.331]\nCommon headache triggers:\n- Dehydration\n- Stress and tension\n- Poor sleep\n- Skipped meals\n- Eye strain\n- Weather changes\n- Certain foods (alcohol, processed meats, aged cheese)\n\nNatural headache remedies:\n- Drink water and stay hydrated\n- Apply cold or warm compress to head or neck\n- Rest in a dark, quiet room\n- Gentle massage of temples and neck\n- Peppermint or lavender essential oils\n- Caffeine in small amounts (can help or hurt)\n- Regular sleep schedule\n\nChapter 17: Digestive Health\n\n[source chunk_id=47 score=0.329]\nQuick Energy Boosters:\n1. 10 jumping jacks\n2. Glass of cold water\n3. Step outside for sunlight\n4. Power pose for 2 minutes\n5. Healthy snack (nuts, fruit)\n6. Brief walk around the block\n7. Upbeat music\n8. Splash cold water on face\n\nSleep Checklist:\n- Room temperature 65-68F\n- Blackout curtains or sleep mask\n- No screens 1 hour before bed\n- No caffeine after 2 PM\n- Consistent sleep and wake times\n- Relaxing bedtime routine\n- Comfortable mattress and pillows\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 8,
+    "question": "I want to lose weight. Suggest a good workout plan and a diet plan.",
+    "response": {
+      "answer": "Absolutely \u2014 here\u2019s a simple, sustainable weight-loss plan based on the wellness guidance I found.\n\n## Workout plan\nThe key is to start slowly and increase gradually.\n\n### Beginner weekly schedule\n- **Monday:** 20-minute walk + 10 minutes of stretching\n- **Tuesday:** 15 minutes of bodyweight exercises  \n  - squats  \n  - push-ups  \n  - planks\n- **Wednesday:** Rest or gentle yoga\n- **Thursday:** 20-minute walk + 10 minutes of stretching\n- **Friday:** 15 minutes of bodyweight exercises\n- **Saturday:** 30-minute recreational activity  \n  - swimming, cycling, hiking, etc.\n- **Sunday:** Rest\n\n### How to progress\nUse **progressive overload** over time:\n- add a little more walking time\n- increase reps or sets\n- reduce rest time\n- make exercises slightly harder as you get fitter\n\n## Diet plan\nA balanced diet is the main focus. Aim for meals built around:\n\n- **Protein:** helps with muscle repair and keeps you full  \n  Examples: chicken, fish, eggs, legumes, dairy\n- **Complex carbs:** steady energy  \n  Examples: whole grains, fruits, vegetables\n- **Healthy fats:** support hormones and nutrient absorption  \n  Examples: olive oil, avocado, nuts, fatty fish\n\n### Simple meal structure\nTry to include:\n- **protein + vegetables + whole grains** at most meals\n- healthy snacks to reduce impulse eating\n- enough water throughout the day\n\n### Sample day\n- **Breakfast:** Overnight oats with berries and nuts\n- **Snack:** Apple with almond butter\n- **Lunch:** Grilled chicken salad with mixed greens and olive oil dressing\n- **Snack:** Greek yogurt with honey\n- **Dinner:** Baked salmon with roasted vegetables and quinoa\n- **Evening:** Herbal tea\n\n## Meal planning tips\n- review your week and plan for busy days\n- choose 3\u20134 main dishes that can make leftovers\n- prep ingredients ahead of time\n- make a shopping list by section\n\nIf you want, I can turn this into a **7-day weight-loss workout + meal plan** for your schedule and food preferences. Also, if you have any medical conditions, it\u2019s best to check with a healthcare professional before starting a new plan.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 9,
+          "score": 0.472,
+          "preview": "Starting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Sche"
+        },
+        {
+          "chunk_id": 0,
+          "score": 0.467,
+          "preview": "The Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercis"
+        },
+        {
+          "chunk_id": 10,
+          "score": 0.441,
+          "preview": "Progressive overload is the gradual increase of stress placed on the body during exercise training. This can be achieved by increasing weight, reps, sets, or de"
+        },
+        {
+          "chunk_id": 14,
+          "score": 0.507,
+          "preview": "Sample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad wi"
+        },
+        {
+          "chunk_id": 11,
+          "score": 0.454,
+          "preview": "A balanced diet provides your body with the nutrients it needs to function properly. The key components include:\n\nMacronutrients:\n- Carbohydrates: Primary energ"
+        },
+        {
+          "chunk_id": 13,
+          "score": 0.441,
+          "preview": "Chapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Re"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'weight loss workout plan diet plan sustainable safe exercise nutrition general guidance'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=9 score=0.472]\nStarting a new exercise routine can feel overwhelming. The key is to start slowly and gradually increase intensity and duration over time.\n\nBeginner Weekly Schedule:\n- Monday: 20-minute walk + 10 minutes stretching\n- Tuesday: 15 minutes bodyweight exercises (squats, push-ups, planks)\n- Wednesday: Rest or gentle yoga\n- Thursday: 20-minute walk + 10 minutes stretching\n- Friday: 15 minutes bodyweight exercises\n- Saturday: 30-minute recreational activity (swimming, cycling, hiking)\n- Sunday: Rest\n\n[source chunk_id=0 score=0.467]\nThe Personal Wellness Guide\nA Comprehensive Resource for Health and Well-being\n\nPART 1: EXERCISE AND MOVEMENT\n\nChapter 1: Understanding Exercise Basics\n\nExercise is one of the most important things you can do for your health. Regular physical activity can improve your brain health, help manage weight, reduce the risk of disease, strengthen bones and muscles, and improve your ability to do everyday activities.\n\n[source chunk_id=10 score=0.441]\nProgressive overload is the gradual increase of stress placed on the body during exercise training. This can be achieved by increasing weight, reps, sets, or decreasing rest time between sets.\n\nPART 2: NUTRITION AND DIET\n\nChapter 4: Fundamentals of Healthy Eating\n\nA balanced diet provides your body with the nutrients it needs to function properly. The key components include:\n\n"
+        },
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'healthy eating weight loss balanced diet portion control protein vegetables whole grains hydration advice'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=14 score=0.507]\nSample Day of Balanced Eating:\n- Breakfast: Overnight oats with berries and nuts\n- Mid-morning snack: Apple with almond butter\n- Lunch: Grilled chicken salad with mixed greens and olive oil dressing\n- Afternoon snack: Greek yogurt with honey\n- Dinner: Baked salmon with roasted vegetables and quinoa\n- Evening: Herbal tea\n\nChapter 6: Hydration\n\n[source chunk_id=11 score=0.454]\nA balanced diet provides your body with the nutrients it needs to function properly. The key components include:\n\nMacronutrients:\n- Carbohydrates: Primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.\n- Proteins: Essential for muscle repair and immune function. Good sources include lean meats, fish, eggs, legumes, and dairy.\n- Fats: Necessary for hormone production and nutrient absorption. Focus on healthy fats from olive oil, avocados, nuts, and fatty fish.\n\n[source chunk_id=13 score=0.441]\nChapter 5: Meal Planning for Wellness\n\nEffective meal planning saves time, reduces stress, and helps maintain a healthy diet.\n\nWeekly Meal Planning Steps:\n1. Review your schedule for the week and identify busy days\n2. Choose 3-4 main dishes that can provide leftovers\n3. Plan for healthy snacks to avoid impulse eating\n4. Create a detailed shopping list organized by store section\n5. Prep ingredients in advance when possible\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 9,
+    "question": "How do I improve work-life balance and reduce screen time?",
+    "response": {
+      "answer": "Here are practical ways to improve work-life balance and cut down screen time:\n\n### Work-life balance\n- **Set clear boundaries** between work and personal time.\n- **Disconnect after hours** from work email and calls when possible.\n- **Schedule personal time** the way you would schedule meetings.\n- **Learn to say no** to non-essential commitments.\n- **Take regular breaks** during the day.\n- **Use vacation time** and really step away.\n- **Delegate tasks** when you can.\n\n### Reduce screen time\n- **Set specific times** to check email and social media instead of checking constantly.\n- **Turn off non-essential notifications** so your phone isn\u2019t pulling you in all day.\n- **Use screen-time tracking/limit apps** to build awareness and set caps.\n- **Create tech-free zones**, like the bedroom or dining table.\n- **Practice digital sabbaths** or regular screen-free periods.\n- **Take eye breaks** using the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.\n- **Curate your feeds** so what you see is more positive and less draining.\n\n### A simple place to start\nTry just 2\u20133 changes this week:\n1. No phone at meals  \n2. No work email after a set evening time  \n3. 10-minute screen-free break every few hours  \n\nIf you want, I can also help you make a **custom weekly plan** for work-life balance and screen-time reduction.",
+      "used_retrieval": true,
+      "sources": [
+        {
+          "chunk_id": 45,
+          "score": 0.652,
+          "preview": "Digital wellness practices:\n- Set specific times to check email and social media\n- Use apps to track and limit screen time\n- Take regular breaks (20-20-20 rule "
+        },
+        {
+          "chunk_id": 41,
+          "score": 0.591,
+          "preview": "Strategies for better balance:\n- Set clear boundaries between work and personal time\n- Learn to say no to non-essential commitments\n- Schedule personal time lik"
+        },
+        {
+          "chunk_id": 40,
+          "score": 0.532,
+          "preview": "PART 7: LIFESTYLE AND WELLNESS\n\nChapter 19: Work-Life Balance\n\nMaintaining balance between professional responsibilities and personal life is essential for long"
+        }
+      ],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "search_wellness_knowledge({'query': 'work-life balance reduce screen time practical tips boundaries habits'})"
+        },
+        {
+          "node": "tools",
+          "detail": "[source chunk_id=45 score=0.652]\nDigital wellness practices:\n- Set specific times to check email and social media\n- Use apps to track and limit screen time\n- Take regular breaks (20-20-20 rule for eyes)\n- Create tech-free zones (bedroom, dining table)\n- Turn off non-essential notifications\n- Practice digital sabbaths\n- Curate your social media feeds for positivity\n\nAPPENDIX: QUICK REFERENCE GUIDES\n\n[source chunk_id=41 score=0.591]\nStrategies for better balance:\n- Set clear boundaries between work and personal time\n- Learn to say no to non-essential commitments\n- Schedule personal time like you would meetings\n- Take regular breaks throughout the day\n- Use vacation time\n- Delegate when possible\n- Disconnect from work emails/calls after hours\n\nChapter 20: Social Connections and Health\n\nStrong social connections are linked to better mental and physical health, increased longevity, and greater happiness.\n\n[source chunk_id=40 score=0.532]\nPART 7: LIFESTYLE AND WELLNESS\n\nChapter 19: Work-Life Balance\n\nMaintaining balance between professional responsibilities and personal life is essential for long-term well-being.\n\nSigns of poor work-life balance:\n- Constant exhaustion\n- Neglecting personal relationships\n- No time for hobbies or self-care\n- Feeling like you're always \"on\"\n- Physical health declining\n\n"
+        }
+      ]
+    }
+  },
+  {
+    "n": 10,
+    "question": "Is the air quality in Delhi safe for an outdoor run today?",
+    "response": {
+      "answer": "No \u2014 based on current air-quality reports, Delhi does **not** look safe for an outdoor run today.\n\n- Current AQI is reported around **287** (\u201c**very unhealthy**\u201d) with **PM2.5** as the main pollutant.\n- Health guidance for this level says to **avoid outdoor exercise** and, if possible, stay indoors and use a good air purifier.\n- If you need to go out, consider a **high-quality N95 mask**, but even then intense exercise outdoors is not a good idea.\n\nIf you want, I can help you find **safer indoor workout alternatives** for today.",
+      "used_retrieval": false,
+      "sources": [],
+      "trace": [
+        {
+          "node": "agent",
+          "detail": "tavily_search({'query': 'Delhi air quality today AQI outdoor run safe today', 'include_domains': ['aqi.in', 'waqi.info', 'cpcb.nic.in', 'iqair.com'], 'search_depth': 'advanced', 'topic': 'general', 'time_range': 'day'})"
+        },
+        {
+          "node": "tools",
+          "detail": "{\"query\": \"Delhi air quality today AQI outdoor run safe today\", \"follow_up_questions\": null, \"answer\": null, \"images\": [], \"results\": [{\"url\": \"https://www.iqair.com/ae/air-quality/india/delhi/delhi\", \"title\": \"Delhi Air Quality Index (AQI) and India Air Pollution | IQAir United Arab Emirates\", \"content\": \"World\\n\\n# Air quality in Delhi\\n\\n## Air quality index (AQI\u207a) and PM2.5 air pollution in Delhi \u2022 3.3M Followers \u2022 20:30, Nov 30 Local time\\n\\nDelhi, India Air Quality Alert nearby\\n\\nDelhi, India Air Quality Alert nearby\\n\\nView alert\\n\\n287\\n\\nUS AQI\u207a\\n\\nVery unhealthy\\n\\nMain pollutant:\\n\\nPM2.5\\n\\n211.9 \u00b5g/m\u00b3\\n\\n23\u00b0\\n\\n2 km/h\\n\\n34 %\\n\\n## Hourly forecast\\n\\nDelhi air quality index (AQI\u207a) forecast\\n\\n## Daily forecast\\n\\nDelhi air quality index (AQI\u207a) forecast\\n\\n254\\n\\n25\u00b0\\n\\n19\u00b0\\n\\n5\\n\\nkm/h\\n\\n32%\\n\\n178\\n\\n26\u00b0\\n\\n19\u00b0\\n\\n5\\n\\nkm/h\\n\\n33%\\n\\n188\\n\\n26\u00b0\\n\\n20\u00b0\\n\\n6\\n\\nkm/h\\n\\n27%\\n\\n## Air pollutants\\n\\nWhat is the current air quality in Delhi?\\n\\nPM2.5 concentration is currently 42.4 times the World Health Organization annual PM2.5 guideline value.\\n\\n[](\\n\\n## Real-time Delhi air pollution map\\n\\nair quality map\\n\\nHealth recommendations\\n\\nAvoid outdoor exercise [...] Health recommendations\\n\\nAvoid outdoor exercise\\n\\nClose your windows to avoid dirty outdoor air\\n\\nGet a monitor\\n\\nWear a mask outdoors\\n\\nGet a mask\\n\\nRun an air purifier\\n\\nGet an air purifier\\n\\nHealth recommendations\\n\\nAvoid outdoor exercise\\n\\nClose your windows to avoid dirty outdoor air\\n\\nGet a monitor\\n\\nWear a mask outdoors\\n\\nGet a mask\\n\\nRun an air purifier\\n\\nGet an air purifier\\n\\n[](\\n\\n## Real-time Delhi air pollution map\\n\\nair quality map\\n\\n## Most polluted locations near Delhi\\n\\nWorldwide AQI\u207a ranking\\n\\n## Most polluted locations near Delhi\\n\\nWorldwide AQI\u207a ranking\\n\\n## Measure your own air quality\\n\\nGet a monitor and contribute air quality data in your city.\", \"score\": 0.5643386, \"raw_content\": null, \"id\": \"cb1f58-00\"}, {\"url\": \"https://www.aqi.in/dashboard/india/delhi/new-delhi/pm\", \"title\": \"New Delhi Particulate Matter (PM2.5) Level: Real-Time Air Pollution Alerts\", \"content\": \"Particulate Matter (PM\u2082.\u2085)\\n\\n264\u00b5g/m\u00b3\\n\\n---\\n\\nHazardous\\n\\nLast Updated: 2026-11-14 12:01 (Local Time)\\n\\nHazardous PM\u2082.\u2085 level in New Delhi\\n\\nAQI LogoMap\\n\\nNew Delhi\\n\\nGood\\n\\n030\\n\\nModerate\\n\\n60\\n\\nPoor\\n\\n90\\n\\nUnhealthy\\n\\n120\\n\\nSevere\\n\\n250\\n\\nHazardous\\n\\n380+\\n\\nWhat is the Current PM\u2082.\u2085 Level?\\n\\nNew Delhi\\n\\nThe current PM\u2082.\u2085level in New Delhibased on the average air quality level across the city is 264 \u00b5g/m\u00b3, which is considered unsafe for the citizens.\\n\\n17.6xAbove\\n\\nThe current PM\u2082.\u2085level in New Delhiis 17.6x Above the recommended WHO guideline of 15 \u00b5g/m\u00b3.\\n\\nAQI Graph\\n\\nHistoric Air Quality Graph of Particulate Matter (PM\u2082.\u2085)\\n\\nNew Delhi\\n\\n24 Hours\\n\\nPM\u2082.\u2085\\n\\nNew Delhi [...] Current PM\u2082.\u2085 levels are warning of emergency conditions. Avoid all outdoor activities, stay indoors with windows and doors closed, use air purifiers, and wear high-quality masks to protect yourself. [...] Breathing problems\\n\\nBreathing problems\\n\\nCoughing, wheezing, and shortness of breath.\\n\\nHealth Advice Based on Current PM\u2082.\u2085 Level In\\n\\nNew Delhi\\n\\n13.3Cigarettes per day\\n\\nCigarette\\n\\nBreathing the air in this location is as harmful as smoking 13.3 cigarettes a day.\\n\\nSource:\\n\\nBerkeley Earth\\n\\nAir Purifier\\n\\nAir PurifierTurn On\\n\\nCar Filter\\n\\nCar FilterMust\\n\\nN95 Mask\\n\\nN95 MaskMust\\n\\nStay Indoor\\n\\nStay IndoorMust\\n\\nMust turn on the air purifier to enjoy fresh air.\\n\\nGet an Air Purifier\\n\\nAs per the current PM\u2082.\u2085, must use car cabin filters inside your vehicle.\\n\\nGet a Car Filter\\n\\nMust wear a mask to shield yourself from pollutant exposure.\\n\\nGet a N95 Mask\\n\\nBetter to avoid outdoor activities during poor air quality.\\n\\n## Recommendations by Prana Air Logo\\n\\nPM\u2082.\u2085 Monitor\\n\\n### PM\u2082.\u2085 Monitor\", \"score\": 0.54210585, \"raw_content\": null, \"id\": \"8618eb-01\"}, {\"url\": \"https://www.iqair.com/in-en/air-quality/india/delhi/karol-bagh\", \"title\": \"Karol Bagh Air Quality Index (AQI) and India Air Pollution - IQAir\", \"content\": \"Delhi, India Air Quality Alert nearby. View alert. 204*. US AQI\u207a. Very unhealthy. face expression based on aqi value. Main pollutant: PM2.5. 128.3 \u00b5g/m\u00b3.\", \"score\": 0.37926343, \"raw_content\": null, \"id\": \"0fb0c2-02\"}], \"response_time\": 3.58, \"request_id\": \"908258df-0b5e-465f-986d-308510c0b786\"}"
+        }
+      ]
+    }
+  }
+]
