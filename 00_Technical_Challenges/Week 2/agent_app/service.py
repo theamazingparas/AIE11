@@ -7,13 +7,16 @@ messages; an API promises one clean, validated object. You close that gap here.
 
 from pathlib import Path
 
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import HumanMessage,ToolCall
 from langchain_core.runnables import Runnable
 
 from .graph import build_agent_graph
 from .index import build_retriever
 from .schemas import AskRequest, AskResponse, Source, TraceStep
-from .tools import build_web_search_tool, make_search_tool
+from .tools import build_web_search_tool, make_search_tool, WELLNESS_SEARCH_TOOL_NAME
+import re
+
+MIN_SCORE = 0.40
 
 
 def build_agent(corpus_path: Path, k: int = 3) -> Runnable:
@@ -28,13 +31,34 @@ def build_agent(corpus_path: Path, k: int = 3) -> Runnable:
     the tool list, so the agent can reach the live web the moment you add a key — and the graph
     needs no change, because `build_agent_graph` takes the whole list.
     """
-    retriever = build_retriever(corpus_path, k=k)
+    retriever = build_retriever(corpus_path, k=k, min_score=MIN_SCORE)
     search_tool = make_search_tool(retriever)
     tools = [search_tool]
     web_search = build_web_search_tool()  # None unless TAVILY_API_KEY is set
     if web_search is not None:
         tools.append(web_search)
     return build_agent_graph(tools)
+
+
+def build_tool_call_details(tool_calls: list[ToolCall]) -> str:
+    detail = ", ".join(f'{tc["name"]}({tc["args"]})' for tc in tool_calls)
+    return detail
+
+PREVIEW_CHARS = 160
+
+_SOURCE_BLOCK = re.compile(
+    r"\[source chunk_id=(?P<chunk_id>\d+) score=(?P<score>-?\d+(?:\.\d+)?)\]\s*"
+    r"(?P<text>.*?)"
+    r"(?=\[source chunk_id=|\Z)",
+    re.DOTALL,
+)
+
+def parse_source_message(content: str) -> list[Source]:
+    """Parse a wellness-search ToolMessage's content into Source objects."""
+    return [
+        Source(chunk_id=int(cid), score=float(score), preview=text.strip()[:PREVIEW_CHARS])
+        for cid, score, text in _SOURCE_BLOCK.findall(content)
+    ]
 
 
 def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
@@ -73,4 +97,40 @@ def answer_question(request: AskRequest, agent: Runnable) -> AskResponse:
     live on `getattr(msg, "tool_calls", None)`. A ToolMessage carries `.name` and `.content`.
     Keep this function pure data-shaping — no model or retriever calls happen here.
     """
-    raise NotImplementedError("Write answer_question() in agent_app/service.py")
+
+    response = agent.invoke({"messages": [HumanMessage(content=request.question)]})
+    trace_steps = []
+    sources = []
+    answer = ""
+    retrieval_used = False
+    for msg in response["messages"]:
+        if msg.type == "ai":
+            tool_calls = getattr(msg, "tool_calls", None)
+            if not tool_calls:
+                answer = msg.content
+            else:
+                step = TraceStep(
+                    node="agent",
+                    detail=build_tool_call_details(tool_calls)
+                )
+                trace_steps.append(step)
+        elif msg.type == "tool":
+            step = TraceStep(
+                node="tools",
+                detail=msg.content
+            )
+            trace_steps.append(step)
+            if msg.name == WELLNESS_SEARCH_TOOL_NAME:
+                retrieval_used = True
+                sources_used = parse_source_message(msg.content)
+                sources = sources + sources_used
+
+
+    ask_response = AskResponse(
+        answer=answer,
+        used_retrieval=retrieval_used,
+        sources=sources,
+        trace=trace_steps
+    )
+
+    return ask_response

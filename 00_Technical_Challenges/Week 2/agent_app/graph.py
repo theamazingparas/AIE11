@@ -9,24 +9,31 @@ the router (the one real decision in any agent) and the graph that wires it toge
 
 from typing import Annotated, Literal, TypedDict
 
-from langchain_core.messages import BaseMessage
 from langchain_core.runnables import Runnable
 from langchain_core.tools import BaseTool
 from langgraph.graph.message import add_messages
+from langchain_openai import ChatOpenAI
+from langgraph.prebuilt import ToolNode
+from langgraph.graph import StateGraph, START, END
+from langchain_core.messages import BaseMessage, SystemMessage
 
 from .index import CHAT_MODEL
 
 SYSTEM_PROMPT = (
     "You are a supportive wellness assistant with a health & wellness knowledge base.\n"
+    "- SCOPE: You ONLY help with health and wellness (exercise, nutrition, sleep, stress, healthy habits). "
+    "For ANY other request, including coding, programming, general trivia, homework, or writing tasks, "
+    "even if it is simple or quick, do NOT attempt it. Reply in one sentence that you're a wellness assistant "
+    "and can't help with that, and suggest a wellness topic instead.\n"
+    "- For basic calculation based questions, do the maths and return the result. No need to call any tool in this case.\n"
     "- For questions about health, fitness, nutrition, sleep, or stress, ALWAYS call the "
     "search_wellness_knowledge tool first and answer from what it returns.\n"
     "- If the knowledge base doesn't cover it, say so honestly rather than guessing. For current "
     "information it can't contain (recent research, today's conditions), use the web search tool "
     "if one is available.\n"
-    "- For anything else, just answer directly.\n"
+    "- For something that is critical and requires medical expertise, tell to do so and do not answer from guide or web search\n"
     "- Be encouraging, and remind users to consult a professional for medical concerns."
 )
-
 
 class AgentState(TypedDict):
     """The agent's whole memory: a list of messages, appended to as it loops."""
@@ -43,8 +50,11 @@ def should_continue(state: AgentState) -> Literal["tools", "end"]:
     This function is the decision `create_agent` made for you in Session 3. Look at the last
     message in `state["messages"]` and check its `.tool_calls`.
     """
-    raise NotImplementedError("Write should_continue() in agent_app/graph.py")
 
+    last_message = state["messages"][-1]
+    if getattr(last_message, "tool_calls", None):
+        return "tools"
+    return "end"
 
 def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     """Wire the ReAct loop and compile it.
@@ -75,4 +85,29 @@ def build_agent_graph(tools: list[BaseTool]) -> Runnable:
     Guardrail worth knowing: a compiled graph takes a `recursion_limit` at invoke time, so a
     confused loop stops instead of running forever. Bounding it cleanly is a Step 4 option.
     """
-    raise NotImplementedError("Write build_agent_graph() in agent_app/graph.py")
+    llm = ChatOpenAI(model=CHAT_MODEL, temperature=0)
+    llm_with_tools = llm.bind_tools(tools)
+
+    def agent_node(state: AgentState):
+        """Call the model with the running conversation; return its reply."""
+        messages = [SystemMessage(content=SYSTEM_PROMPT)] + state["messages"]
+        response = llm_with_tools.invoke(messages)
+        return {"messages": [response]}
+
+    tool_node = ToolNode(tools)
+
+    workflow = StateGraph(AgentState)
+    workflow.add_node("agent", agent_node)
+    workflow.add_node("tools", tool_node)
+
+    workflow.add_edge(START, "agent")
+    workflow.add_conditional_edges(
+        "agent",
+        should_continue,
+        {"tools": "tools", "end": END},  # map the router's return value to the next node
+    )
+    workflow.add_edge("tools", "agent")  # the loop: after tools, think again
+
+    agent = workflow.compile()
+
+    return agent

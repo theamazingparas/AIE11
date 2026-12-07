@@ -10,7 +10,7 @@ there the tool returned a loose string. Here the output format matters, because
 
 import os
 
-from langchain_core.retrievers import BaseRetriever
+from .retriever import ScoredSearcher
 from langchain_core.tools import BaseTool, tool
 
 # The per-source line format the tool must emit, and the service must parse. Keep them in
@@ -45,7 +45,7 @@ def build_web_search_tool() -> BaseTool | None:
     return TavilySearch(max_results=3)
 
 
-def make_search_tool(retriever: BaseRetriever) -> BaseTool:
+def make_search_tool(retriever: ScoredSearcher) -> BaseTool:
     """Build the `search_wellness_knowledge` tool, closed over a ready retriever.
 
     Args:
@@ -73,4 +73,25 @@ def make_search_tool(retriever: BaseRetriever) -> BaseTool:
     Hint: define an inner `@tool`-decorated function and `return` it. The decorator turns a
     function into a tool; closing over `retriever` is what lets the tool reach your index.
     """
-    raise NotImplementedError("Write make_search_tool() in agent_app/tools.py")
+
+    @tool
+    def search_wellness_knowledge(query: str) -> str:
+        """Search the wellness knowledge base for health, fitness, nutrition, sleep, and mental-wellness info.
+        
+        Use this whenever the user asks a wellness question (exercise, diet, sleep, stress, healthy habits).
+
+        Args:
+            query: wellness related query
+        """
+        result = retriever.search(query)
+        if not result:
+            return "nothing found"
+        else:
+            result_string = ""
+            for (doc,score) in result:
+                chunk_id = doc.metadata["chunk_id"]
+                source_line = SOURCE_LINE.format(chunk_id=chunk_id, score=score)
+                result_string += source_line + "\n" + doc.page_content + "\n\n"
+            return result_string
+
+    return search_wellness_knowledge
