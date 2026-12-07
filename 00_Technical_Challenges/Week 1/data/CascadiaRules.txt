@@ -1,0 +1,829 @@
+================================================================================
+                                  CASCADIA™
+                              Complete Rulebook
+================================================================================
+
+A puzzly tile-laying and token-drafting game featuring the habitats and
+wildlife of the Pacific Northwest.
+
+  Designer ........ Randy Flynn
+  Players ......... 1–4
+  Ages ............ 10+
+  Publisher ....... Flatout Games CoLab / Alderac Entertainment Group (AEG)
+
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+  1.  About the Game
+  2.  Components
+  3.  Key Terms
+  4.  Setup
+  5.  Gameplay Overview
+  6.  Turn Summary
+        6.1  Step 1 – Select a Habitat Tile and Wildlife Token
+             (Overpopulation, Nature Tokens)
+        6.2  Step 2 – Place the Tile and Token into Your Environment
+        6.3  Step 3 – Refill the Display
+  7.  Tile Overview (Habitat Tiles, Keystone Tiles, Nature Tokens)
+  8.  End of the Game
+  9.  Final Scoring
+        9.1  Wildlife Scoring Cards
+        9.2  Habitat Tile Corridors
+        9.3  Habitat Corridor Majorities (bonuses)
+        9.4  Nature Tokens
+        9.5  Winner and Tie-breaker
+        9.6  Worked Scoring Example
+  10. Wildlife Scoring Cards – Full Details
+        10.1 Bear   10.2 Elk   10.3 Salmon   10.4 Hawk   10.5 Fox
+  11. Solo Mode
+  12. Variants (Family, Intermediate)
+  13. Cascadia Achievements
+        13.1 Achievement Hiking Chart
+        13.2 Objective Icon Key
+        13.3 Scenarios (1–15)
+        13.4 Normal Game Achievements (1–25)
+        13.5 Rule Restriction Achievements (1–10)
+  14. Quick Reference
+
+
+================================================================================
+1. ABOUT THE GAME
+================================================================================
+
+The Pacific Northwest, also called Cascadia (pronounced kas-KAE-dee-uh), is a
+region of western North America bounded by the Pacific Ocean to the west and,
+loosely, by the Rocky Mountains to the east. It is commonly considered to
+include British Columbia and Yukon Territory (Canada) and Idaho, Oregon and
+Washington (USA).
+
+In Cascadia, players compete to create the most diverse Pacific Northwest
+environment. Each turn you draft a Habitat Tile and a Wildlife Token and add
+them to your growing landscape mosaic.
+
+You score points in two main ways:
+
+  * WILDLIFE: arranging wildlife tokens into the patterns rewarded by the five
+    Wildlife Scoring Cards in play (one card per species; the cards change from
+    game to game).
+  * HABITATS: building the largest contiguous corridor of each of the five
+    habitat types, plus bonuses for having the largest corridor among players.
+
+The goal is to create the most harmonious ecosystem — the highest total score.
+
+
+================================================================================
+2. COMPONENTS
+================================================================================
+
+  * 85 Habitat Tiles, including 25 Keystone Tiles
+      Habitats: Mountains, Forests, Prairies, Wetlands, Rivers
+  * 5 Starter Habitat Tiles
+  * 100 Wildlife Tokens
+      20 Bear, 20 Elk, 20 Salmon, 20 Hawk, 20 Fox
+  * 21 Wildlife Scoring Cards
+      4 Bear (A–D), 4 Elk (A–D), 4 Salmon (A–D), 4 Hawk (A–D), 4 Fox (A–D),
+      1 Family / Intermediate Variant card (double-sided)
+  * 25 Nature Tokens (pine cones from the Douglas Fir)
+  * 1 Cloth Bag (holds the Wildlife Tokens)
+  * 1 Scorepad
+
+Missing components: https://alderac.com/customer-service
+
+
+================================================================================
+3. KEY TERMS
+================================================================================
+
+  Environment ........ All tiles and tokens in front of a player, including
+                       their Starter Habitat Tile.
+  Habitat Tile ....... A hexagonal tile showing 1 or 2 terrain types and 1–3
+                       wildlife symbols (the wildlife that may be placed on it).
+  Keystone Tile ...... A Habitat Tile with a single terrain type and a single
+                       wildlife symbol. Placing that wildlife on it earns a
+                       Nature Token.
+  Wildlife Token ..... A round token depicting one of the 5 animals.
+  Display ............ The 4 face-up Habitat Tiles, each paired with 1 Wildlife
+                       Token, in the centre of the play area.
+  Combination ........ One Habitat Tile + its paired Wildlife Token.
+  Corridor ........... A group of connected tiles of the same habitat type.
+  Adjacent ........... Two hexes sharing a side (each hex has 6 neighbours).
+  Wipe ............... Remove Wildlife Tokens from the display and replace them
+                       with new ones from the bag.
+
+
+================================================================================
+4. SETUP
+================================================================================
+
+(Solo setup differs slightly – see Section 11.)
+
+  1. Put all 100 Wildlife Tokens in the Cloth Bag and shake them well.
+
+  2. Randomly select Habitat Tiles according to player count, WITHOUT looking
+     at the tiles you include or exclude:
+
+         Players | Tiles used | Tiles removed (from 85)
+         --------+------------+------------------------
+            2    |     43     |          42
+            3    |     63     |          22
+            4    |     83     |           2
+
+     (This is 20 tiles per player plus 3.)
+     Shuffle the chosen tiles and stack them face down in any number of stacks
+     within reach of all players. Return excluded tiles to the box unseen.
+
+  3. Randomly choose 1 Wildlife Scoring Card for each of the 5 wildlife (Bear,
+     Elk, Salmon, Hawk, Fox) and place them face up in the centre where all can
+     see them. Return the rest to the box.
+     First game recommendation: use the five "A" cards (marked "A" in the
+     bottom-right corner).
+
+  4. Randomly give each player 1 Starter Habitat Tile, placed face up in front
+     of them. Return unused Starter Tiles to the box.
+
+  5. Reveal 4 Habitat Tiles from the stacks and place them face up in the
+     centre of the play area.
+
+  6. Draw 4 Wildlife Tokens from the bag and pair them, in order, with the 4
+     Habitat Tiles, forming 4 combinations of 1 tile + 1 token.
+
+  7. Place the Nature Tokens in a general supply within reach of all players.
+
+  8. The player who most recently saw one of the game's wildlife in real life
+     goes first (or choose the first player randomly).
+
+
+================================================================================
+5. GAMEPLAY OVERVIEW
+================================================================================
+
+Starting with the first player and going clockwise, each player takes turns.
+On a turn, you select one Habitat Tile + Wildlife Token combination from the
+display and play them into your environment. At the end of your turn, the tile
+and token you took are replaced from the face-down stacks and the bag.
+
+The game ends when there are no Habitat Tiles left to replace the one a player
+took. Each player plays exactly 20 turns. Then final scoring takes place; the
+highest score wins.
+
+
+================================================================================
+6. TURN SUMMARY
+================================================================================
+
+Each turn has these steps:
+  1. Resolve overpopulation, (optionally) spend Nature Tokens, then select a
+     Habitat Tile and a Wildlife Token.
+  2. Place the Habitat Tile and (optionally) the Wildlife Token into your
+     environment.
+  3. Refill the display.
+
+--------------------------------------------------------------------------------
+6.1 STEP 1 – SELECT A HABITAT TILE AND WILDLIFE TOKEN
+--------------------------------------------------------------------------------
+
+At the start of each turn there are 4 Habitat Tiles and 4 Wildlife Tokens in
+the display, arranged as 4 distinct combinations (choices).
+
+OVERPOPULATION – check BEFORE you make your selection:
+
+  (a) FOUR of the same Wildlife Token (mandatory wipe)
+      If all 4 tokens in the display are the same animal, they are
+      automatically wiped. Set all 4 aside, then draw 4 new tokens from the bag
+      one at a time and pair each, in order, with a Habitat Tile.
+      This can happen multiple times in a single turn.
+
+  (b) THREE of the same Wildlife Token (optional wipe)
+      If exactly 3 tokens in the display are the same animal, the active player
+      MAY choose to wipe those 3. Set only those 3 aside, then draw 3 new tokens
+      one at a time and pair each, in order, with the empty Habitat Tiles.
+      This optional wipe may be done only ONCE per turn.
+
+  After all overpopulations are resolved, return all wiped tokens to the bag.
+
+MAKING YOUR SELECTION:
+
+Normally you must take one of the existing combinations (the tile together with
+the token paired with it).
+
+NATURE TOKENS – before selecting, you may spend Nature Tokens. Each Nature
+Token spent (returned to the general supply) lets you do ONE of the following:
+
+  1. FREE CHOICE: take ANY one of the four Habitat Tiles and ANY one of the
+     four Wildlife Tokens (they need not be paired).
+  2. WIPE: wipe ANY number of Wildlife Tokens of your choice (any animals) and
+     replace them, using the same replacement process as overpopulation
+     (draw replacements one at a time, pairing them in order).
+
+There is no limit to the number of Nature Tokens you may spend in a turn. If
+you have no Nature Tokens, you must take an existing combination.
+
+--------------------------------------------------------------------------------
+6.2 STEP 2 – PLACE THE TILE AND TOKEN INTO YOUR ENVIRONMENT
+--------------------------------------------------------------------------------
+
+You may place the tile and the token in either order.
+
+HABITAT TILE placement rules:
+  A. The tile must be placed adjacent to a tile already in your environment,
+     i.e. it must touch at least one side of a previously placed tile or your
+     Starter Habitat Tile.
+  B. A tile may not be placed on top of another tile, and tiles already placed
+     may never be moved.
+  Note: Terrain does NOT have to match neighbouring edges. Matching terrain is
+  not a placement rule, but it creates corridors that score at game end.
+  You may rotate the tile to any orientation before placing it.
+
+WILDLIFE TOKEN placement rules:
+  A. The token must be placed on a Habitat Tile that does not already have a
+     Wildlife Token (each tile holds at most ONE token, ever).
+  B. The Habitat Tile must show the matching wildlife symbol (tiles show 1–3
+     wildlife options).
+  * You may place the token on the tile you just took this turn, or on ANY
+    other eligible empty tile in your environment.
+  * If you cannot legally place the token (no empty tile in your environment
+    shows that animal), or you choose not to place it, return it to the bag.
+  * Once placed, wildlife tokens are never moved.
+
+KEYSTONE BONUS: If you place a Wildlife Token on a Keystone Tile (with the
+matching animal), take 1 Nature Token from the supply.
+
+--------------------------------------------------------------------------------
+6.3 STEP 3 – REFILL THE DISPLAY
+--------------------------------------------------------------------------------
+
+After placing, replace what you took:
+  * The Habitat Tile is replaced by the top tile of any face-down stack.
+  * The Wildlife Token is replaced by a random token drawn from the bag.
+Do NOT move the remaining tiles/tokens in the display; simply fill the empty
+spots. (A token returned to the bag in Step 2 may be redrawn.)
+
+Your turn ends; play passes clockwise.
+
+
+================================================================================
+7. TILE OVERVIEW
+================================================================================
+
+HABITAT TILES
+  Each Habitat Tile shows one or two terrain types (Mountains, Forests,
+  Prairies, Wetlands, Rivers) and one, two or three wildlife symbols that may
+  be placed on it.
+    Example: a Wetlands/Rivers tile showing Salmon, Bear and Hawk can hold one
+    Salmon, Bear OR Hawk.
+    Example: a Mountains/Prairies tile showing Bear and Fox can hold one Bear
+    OR Fox.
+  On a dual-terrain tile, each half of the tile belongs to its own habitat for
+  corridor purposes (a tile edge counts as the terrain drawn along it).
+
+KEYSTONE TILES
+  A Keystone Tile has a single terrain type and exactly one wildlife symbol.
+  Whenever you place the matching Wildlife Token on a Keystone Tile you gain
+  1 Nature Token.
+
+NATURE TOKENS
+  Before selecting a tile and token on your turn, you may spend a Nature
+  Token to:
+    1. take ANY one of the four Habitat Tiles and ANY one of the four Wildlife
+       Tokens; or
+    2. wipe any number of Wildlife Tokens and replace them.
+  No limit per turn. At game end, each unspent Nature Token is worth 1 point.
+
+
+================================================================================
+8. END OF THE GAME
+================================================================================
+
+If, at the end of any player's turn, there are no face-down Habitat Tiles left
+to replace the one taken, the game ends immediately and scores are tallied.
+Each player will have played exactly 20 turns (so each environment has 21
+tiles including the Starter Tile).
+
+
+================================================================================
+9. FINAL SCORING
+================================================================================
+
+Record on the Scorepad, for each player:
+  1. Wildlife Scoring Cards (one score per species)
+  2. Habitat Tile Corridors
+  3. Habitat Corridor Majorities (bonuses)
+  4. Nature Tokens
+
+--------------------------------------------------------------------------------
+9.1 WILDLIFE SCORING CARDS
+--------------------------------------------------------------------------------
+Score each of the 5 wildlife according to the Wildlife Scoring Card used this
+game. See Section 10 for every card.
+
+--------------------------------------------------------------------------------
+9.2 HABITAT TILE CORRIDORS
+--------------------------------------------------------------------------------
+For each of the 5 habitat types, score 1 point per tile in your LARGEST
+contiguous corridor of that habitat. Only the single largest group of each
+habitat counts.
+
+Tiles belong to the same corridor if they share at least one matching edge
+(of the six edges of the hex) of that habitat type.
+
+  Example: You have one group of 3 Forests and another group of 4 Forests.
+  You score 4 points for Forests (the largest group).
+
+On the Scorepad, record these points in the top-left section of the box for
+that habitat and player.
+
+--------------------------------------------------------------------------------
+9.3 HABITAT CORRIDOR MAJORITIES (BONUSES)
+--------------------------------------------------------------------------------
+Using the corridor sizes from 9.2, award bonus points for having the LARGEST
+corridor of each habitat type. Record them in the bottom-right corner of the
+habitat box on the Scorepad.
+
+  SOLO GAME
+    +2 points for each habitat type in which your largest corridor is 7 or more
+    tiles.
+
+  2-PLAYER GAME
+    Largest corridor ............... +2 points
+    Tied for largest ............... +1 point each
+    Second largest ................. no bonus
+
+  3- OR 4-PLAYER GAME
+    Largest corridor ............... +3 points
+    Second largest ................. +1 point
+    Two players tied for largest ... +2 points each; no points for next largest
+    3 or 4 players tied for largest  +1 point each; no points for next largest
+    Ties for second largest ........ 0 points each
+
+--------------------------------------------------------------------------------
+9.4 NATURE TOKENS
+--------------------------------------------------------------------------------
+Each unused Nature Token is worth 1 point.
+
+--------------------------------------------------------------------------------
+9.5 WINNER AND TIE-BREAKER
+--------------------------------------------------------------------------------
+Add all points. The player with the most points wins.
+Tie: the tied player with the most Nature Tokens remaining wins. If still
+tied, the tied players share the victory.
+
+--------------------------------------------------------------------------------
+9.6 WORKED SCORING EXAMPLE (3 players: Jade, Lee, Ash)
+--------------------------------------------------------------------------------
+
+                         Jade        Lee         Ash
+  Bear                    11          19           4
+  Elk                     14           7          11
+  Salmon                  12          20          16
+  Hawk                    11           8          14
+  Fox                     11          13          10
+  -- Wildlife total --    59          67          55
+
+  (corridor / bonus)
+  Mountains              6 / 2       5 / –       6 / 2
+  Forests                4 / 1       4 / 1       4 / 1
+  Prairies               7 / 1       3 / –       8 / 3
+  Wetlands               8 / 3       7 / 1       6 / –
+  Rivers                 5 / –       7 / 2       7 / 2
+  -- Habitat total --     37          30          39
+
+  Nature Tokens            2           0           1
+
+  FINAL TOTAL             98          97          95   -> Jade wins
+
+  How Jade's environment scored (Scoring cards: all "A"):
+    * Two pairs of bears ........................... 11 points
+    * A line of two elk and a line of three elk .... 5 + 9 = 14 points
+    * A run of 4 salmon ............................ 12 points
+    * Four hawks (none adjacent to another hawk) ... 11 points
+    * Three foxes .................................. 3 + 5 + 3 = 11 points
+    * Six connected Mountains = 6; tied with Ash for largest (3-player tie of
+      two) .......................................... +2 bonus
+    * Four connected Forests = 4; three-way tie ..... +1 bonus
+    * Seven connected Prairies = 7; second to Ash ... +1 bonus
+    * Eight connected Wetlands = 8; largest ......... +3 bonus
+    * Five connected Rivers = 5; smallest ........... no bonus
+    * Two unused Nature Tokens ...................... 2 points
+
+
+================================================================================
+10. WILDLIFE SCORING CARDS – FULL DETAILS
+================================================================================
+
+General: "adjacent" means sharing a hex side. Each card has a letter (A–D) in
+its corner. One card per species is used per game.
+
+--------------------------------------------------------------------------------
+10.1 BEARS
+--------------------------------------------------------------------------------
+Bears score for groups of a specific size. Groups may be any shape or
+orientation, but two bear groups may NOT be adjacent to one another (a group is
+all bears connected to each other). A group must contain EXACTLY the number of
+bears shown to score; groups of other sizes score nothing.
+
+  BEAR A – Pairs
+    Score based on the total number of pairs (groups of exactly 2 bears):
+        Pairs:   1    2    3    4
+        Points:  4   11   19   27
+
+  BEAR B – Groups of three
+    Score 10 points for each group of exactly 3 bears (any shape).
+
+  BEAR C – Groups of 1, 2 and 3
+    Score for each group of size 1–3:
+        Group size:  1   2   3
+        Points:      2   5   8
+    +3 bonus if you have at least one group of each of the three sizes.
+
+  BEAR D – Groups of 2, 3 and 4
+    Score for each group of size 2–4:
+        Group size:  2   3    4
+        Points:      5   8   13
+
+--------------------------------------------------------------------------------
+10.2 ELK
+--------------------------------------------------------------------------------
+Elk score for groups, most cards requiring a specific shape/formation. Unlike
+bears, elk groups MAY be adjacent to one another, but each elk may score only
+once, as part of a single group/formation. When connected elk could be divided
+into formations in different ways, always use the interpretation that yields
+the most points.
+
+  ELK A – Straight lines
+    Score for each straight line of elk. Lines run flat side to flat side of
+    the hexes, in any of the three directions.
+        Line length:  1   2   3    4
+        Points:       2   5   9   13
+
+  ELK B – Specific shapes (any orientation)
+        1 elk (single) ........................ 2 points
+        2 elk (pair) .......................... 5 points
+        3 elk in a triangle ................... 9 points
+        4 elk in a diamond/rhombus shape
+          (two triangles sharing a side) ...... 13 points
+
+  ELK C – Contiguous groups of any shape
+    Score for each connected group of elk, any shape:
+        Group size:  1   2   3    4    5    6    7   8+
+        Points:      2   4   7   10   14   18   23   28
+
+  ELK D – Circular formations
+    Elk groups must be arranged in a ring/circular formation (as pictured:
+    up to 6 elk forming a ring around a central hex; partial rings count by
+    number of elk in the formation):
+        Size:    1   2   3    4    5    6
+        Points:  2   5   8   12   16   21
+
+--------------------------------------------------------------------------------
+10.3 SALMON
+--------------------------------------------------------------------------------
+Salmon score for RUNS. A run is a group of adjacent salmon in which each salmon
+is adjacent to no more than two other salmon. (A group of 3 salmon in a
+triangle can count as a run, but then no other salmon may be attached to it.)
+A run may not have any other salmon adjacent to it. Groups that break these
+rules are not runs and score nothing.
+
+  SALMON A – Runs up to 7
+        Run size:  1   2   3    4    5    6   7+
+        Points:    2   5   8   12   16   20   25
+
+  SALMON B – Runs up to 5
+        Run size:  1   2   3    4   5+
+        Points:    2   4   9   11   17
+
+  SALMON C – Runs of 3 to 5 only
+        Run size:  3    4   5+
+        Points:   10   12   15
+    (Runs of 1 or 2 score nothing.)
+
+  SALMON D – Runs plus neighbours
+    For each run: 1 point per salmon in the run + 1 point per animal token
+    (any type) adjacent to the run.
+
+--------------------------------------------------------------------------------
+10.4 HAWKS
+--------------------------------------------------------------------------------
+Hawks score for spreading out. A LINE OF SIGHT is a straight line from flat
+side to flat side of the hexes. A line of sight is interrupted only by another
+hawk (it cannot pass through one hawk to reach another); other animals and
+empty tiles do not block it.
+
+  HAWK A – Isolated hawks
+    Score based on the number of hawks NOT adjacent to any other hawk:
+        Hawks:   1   2   3    4    5    6    7   8+
+        Points:  2   5   8   11   14   18   22   26
+
+  HAWK B – Isolated hawks with line of sight
+    Score based on the number of hawks that are not adjacent to any other hawk
+    AND have a direct line of sight to another hawk:
+        Hawks:   2   3    4    5    6    7    8
+        Points:  5   9   12   16   20   24   28
+
+  HAWK C – Lines of sight
+    Score 3 points for each line of sight between two hawks.
+    (Multiple lines of sight may involve the same hawk.)
+
+  HAWK D – Hawk pairs
+    Pair up hawks that have line of sight to each other; each hawk may be in
+    only one pair. For each pair, score based on the number of UNIQUE animal
+    types lying between them (other hawks not counted):
+        Unique animal types:  1   2   3+
+        Points:               4   7    9
+
+--------------------------------------------------------------------------------
+10.5 FOXES
+--------------------------------------------------------------------------------
+Foxes score for adjacency to other animals. Each fox (or fox pair, for card D)
+scores independently, based on the habitat spaces around it: 6 spaces for a
+single fox, 8 spaces for a fox pair.
+
+  FOX A – Unique adjacent animal types
+    For each fox, count unique animal types (INCLUDING other foxes) directly
+    adjacent to it:
+        Unique types:  1   2   3   4   5
+        Points:        1   2   3   4   5
+
+  FOX B – Unique adjacent animal pairs
+    For each fox, count the unique animal types that appear as a pair (2 or
+    more of that type) directly adjacent to it (fox pairs NOT counted). The two
+    animals of a pair do not need to be adjacent to each other.
+        Unique pairs:  1   2   3
+        Points:        3   5   7
+
+  FOX C – Most abundant adjacent animal
+    For each fox, count the adjacent animals of the single most abundant type
+    (foxes NOT counted):
+        Number:  1   2   3   4   5   6
+        Points:  1   2   3   4   5   6
+
+  FOX D – Fox pairs
+    For each pair of adjacent foxes, count the unique animal types that appear
+    as a pair adjacent to the fox pair (other fox pairs NOT counted). The two
+    animals of a pair do not need to be adjacent to each other.
+        Unique adjacent pairs:  1   2   3    4
+        Points:                 5   7   9   11
+
+
+================================================================================
+11. SOLO MODE
+================================================================================
+
+SETUP
+  Follow the 2-player setup (43 Habitat Tiles), except:
+    * Only you receive a Starter Habitat Tile.
+    * Place the Habitat Tile stacks on the LEFT side of the display.
+
+TURN
+  Play a normal turn. Then, BEFORE refilling the display:
+    1. Of those still in the display, discard the tile AND the token furthest
+       from the draw stacks (right-most remaining positions). They are removed
+       from the game.
+    2. Slide the remaining two tiles and two tokens away from the stacks
+       (rightward), creating two pairs if they are not already paired.
+    3. Draw two new Habitat Tiles and two new Wildlife Tokens and fill the
+       empty spaces in the display as usual.
+
+  Example: You spend a Nature Token to take the Keystone Tile (the 4th,
+  furthest position) and the matching Elk token (from the 2nd position, so
+  not paired with it). After placing them, the
+  Mountains–Wetlands tile and the Bear token furthest from the stacks are
+  removed from the game. The remaining two tiles and two tokens slide away from
+  the stacks and form two pairs; then the two empty spaces nearest the stacks
+  are refilled.
+
+END GAME & SCORING
+  The game ends the same way as a multiplayer game (you play exactly 20 turns).
+  Score as in Section 9 (habitat bonus: +2 for each habitat corridor of 7+).
+
+  Solo rating for single games:
+        60+   A good start!
+        70+   You're getting it!
+        80+   Very Good!
+        90+   Excellent!
+       100+   Elite!
+       110+   Ascended!!
+
+  For the full solo experience, try the Scenarios (Section 13.3).
+
+
+================================================================================
+12. VARIANTS
+================================================================================
+
+--------------------------------------------------------------------------------
+FAMILY VARIANT
+--------------------------------------------------------------------------------
+Setup: As standard, except in step 3 use ONLY the Family Variant Wildlife
+Scoring Card (it scores all five wildlife).
+Turns: No changes.
+Scoring: As in Section 9, but you may skip step 3 (Habitat Corridor
+Majorities) if you do not want majority scoring. Highest score wins.
+
+Family Variant Scoring Card:
+  Score each group of the same wildlife, according to group size. Groups may
+  be any shape. Groups of the same animal may not be adjacent (any connected
+  animals of one type form one group).
+        Group size:  1   2   3+
+        Points:      2   5    9
+
+  Example: a group of three Salmon (9), a group of two Foxes (5), a group of
+  two Elk (5), two single Bears (2 + 2) and three single Hawks (2 + 2 + 2).
+
+--------------------------------------------------------------------------------
+INTERMEDIATE VARIANT
+--------------------------------------------------------------------------------
+Plays exactly like the Family Variant, but use the Intermediate Variant
+Wildlife Scoring Card (the reverse side), which awards different points for
+different group sizes. (The rulebook does not list its values; refer to the
+card.)
+
+
+================================================================================
+13. CASCADIA ACHIEVEMENTS
+================================================================================
+
+Achievements can be earned and tracked across multiplayer and solo games, as
+you "hike" through the landscape to become a Cascadian Biologist.
+
+--------------------------------------------------------------------------------
+13.1 ACHIEVEMENT HIKING CHART
+--------------------------------------------------------------------------------
+  * Up to 5 players can track progress. Write your name under one of the five
+    coloured hiking tracks; each track has its own shape:
+        circle, oval, triangle, diamond, square.
+  * You may begin at any time. Each time you play, choose one of three
+    Achievement modes:
+        - Scenarios (13.3)
+        - Normal Game (13.4)
+        - Rule Restrictions (13.5)
+  * Whenever you earn an Achievement, fill in your shape next to that
+    achievement in the relevant mode, then fill in the next shape on your
+    hiking track, left to right.
+  * Milestones on the track:
+         8 Achievements .... River Study
+        16 Achievements .... Wetland Study
+        24 Achievements .... Forest Study
+        32 Achievements .... Mountain Study
+        40 Achievements .... Prairie Study
+        50 Achievements .... Cascadian Biologist
+
+--------------------------------------------------------------------------------
+13.2 OBJECTIVE ICON KEY (used by Scenarios)
+--------------------------------------------------------------------------------
+  * Score at least # total points.
+  * Fully score a Wildlife # of times (achieve the full/maximum scoring
+    condition on that wildlife's card the given number of times).
+  * Score at least # points per any # Habitats.
+  * Score at least # points in each Wildlife shown.
+  * Score at least # points per Habitat shown.
+  * Score # total points in (W)ildlife or (H)abitat.
+  * Play at least # of each Wildlife shown.
+  * Wildlife types shown cannot be placed next to one another.
+  * Habitat types shown cannot be placed next to one another.
+  * Wildlife type cannot be placed on Habitat type.
+  * 1st Wildlife type must be adjacent to 2nd Wildlife type.
+  * Score at least # points per any # Wildlife.
+  * (Pine cone icon) End with at least # Nature Tokens.
+
+--------------------------------------------------------------------------------
+13.3 SCENARIOS
+--------------------------------------------------------------------------------
+Playable solo or multiplayer. Each scenario specifies the Wildlife Scoring
+Cards to use and 1–4 objectives; ALL objectives must be met to pass. Solo
+players are encouraged to go from 1 to 15 (increasing difficulty). In
+multiplayer, choose any scenario; every player who passes fills in their
+Achievement shape (then advances on the hiking chart).
+
+Cards listed in the order Bear / Elk / Salmon / Hawk / Fox.
+
+  #  | Cards       | Objectives
+ ----+-------------+-----------------------------------------------------------
+  1  | A A A A A   | Score 80+ total points.
+  2  | B B B B B   | Score 80+ total points.
+  3  | C C C C C   | Score 80+ total points.
+  4  | D D D D D   | Score 85+ total points.
+  5  | C D B B B   | Score 85+ total points.
+     |             | Fully score Foxes 3 times.
+  6  | D B C C B   | Score 85+ total points.
+     |             | Play at least 4 of each wildlife (Bear, Elk, Salmon,
+     |             |   Hawk, Fox).
+  7  | B C C D C   | Score 90+ total points.
+     |             | Score at least 20 points from Hawks.
+  8  | C B B A D   | Score 90+ total points.
+     |             | End with at least 5 Nature Tokens.
+     |             | Bears and Elk cannot be placed next to one another.
+  9  | C A D C B   | Score 90+ total points.
+     |             | Score at least 10 points in each wildlife (all five).
+     |             | Score at least 5 points in each habitat (all five).
+ 10  | C B D B B   | Score 95+ total points.
+     |             | Score 60+ total Wildlife points.
+     |             | Score at least 7 points in each of any 3 habitats.
+ 11  | B A A C A   | Score 95+ total points.
+     |             | Score at least 30 points from Bears.
+     |             | Forest and River habitats cannot be placed next to one
+     |             |   another.
+ 12  | A B A A C   | Score 95+ total points.
+     |             | Fully score Salmon 1 time.
+     |             | Elk cannot be placed on Forest.
+     |             | Score at least 12 points in any 1 habitat.
+ 13  | D C C B C   | Score 100+ total points.
+     |             | Fully score Elk 1 time.
+     |             | Play at least 5 Hawks.
+     |             | Every Hawk must be adjacent to an Elk.
+ 14  | A C B A D   | Score 100+ total points.
+     |             | Mountains and Prairies cannot be placed next to one
+     |             |   another.
+     |             | Wetlands and Rivers cannot be placed next to one another.
+     |             | Score 35+ total Habitat points.
+ 15  | A D A D A   | Score 100+ total points.
+     |             | End with at least 5 Nature Tokens.
+     |             | Score at least 7 points in each of any 3 habitats.
+     |             | Score at least 20 points in each of any 2 wildlife.
+
+--------------------------------------------------------------------------------
+13.4 NORMAL GAME ACHIEVEMENTS
+--------------------------------------------------------------------------------
+Play a multiplayer game with normal rules. The WINNER may fill in at most ONE
+Achievement shape (if they earned one), then advances on the hiking chart.
+
+   1. Score 80+ points
+   2. Score 85+ points
+   3. Score 90+ points
+   4. Score 95+ points
+   5. Score 100+ points
+   6. Score 105+ points
+   7. Score 110+ points
+   8. Have no Nature Tokens left
+   9. Have no Bears
+  10. Have no Elk
+  11. Have no Salmon
+  12. Have no Hawks
+  13. Have no Foxes
+  14. Have more than 10 of a single Wildlife
+  15. Win the majority for 3 Habitats
+  16. Score 5+ points for all Habitats
+  17. Score 12+ points for a single Habitat
+  18. Score 15+ points from a single Habitat
+  19. Score 10+ points for each Wildlife
+  20. Score 20+ points for two Wildlife
+  21. Score 30+ points for a single Wildlife
+  22. End the game with 5+ Nature Tokens
+  23. End the game with 10+ Nature Tokens
+  24. Have no completed Keystone Habitats
+  25. Only have 3 types of Wildlife
+
+--------------------------------------------------------------------------------
+13.5 RULE RESTRICTION ACHIEVEMENTS
+--------------------------------------------------------------------------------
+Play a multiplayer game with normal rules plus ONE restriction below. The
+WINNER fills in their shape for that restriction, then advances on the hiking
+chart.
+
+   1. At least one habitat edge must match when placing tiles.
+   2. No matching habitats may touch when placing tiles.
+      (Ignore Habitat scoring this game.)
+   3. Habitat scoring change: every Habitat corridor of exactly three tiles
+      scores 3 points.
+   4. Habitat scoring change: Habitat corridors must be 5+ tiles to score.
+   5. Play with a display of only three tile/token pairs.
+   6. Play with two sets of Wildlife Scoring Cards; each player chooses which
+      of the two cards to score for each wildlife.
+   7. Do not use Starter Habitat Tiles; each player's environment starts with
+      two random Habitat Tiles instead.
+   8. Two Nature Tokens are required to take one Nature Token action.
+   9. You may not place the Wildlife Token on the Habitat Tile you just placed.
+  10. Hidden scoring cards: each player starts with one of the five Wildlife
+      Scoring Cards secretly in hand; any remaining cards are public on the
+      table. When you spend a Nature Token, reveal your card by placing it face
+      up on the table.
+
+
+================================================================================
+14. QUICK REFERENCE
+================================================================================
+
+SETUP: Bag all tokens · tiles = 20 × players + 3 · 1 scoring card per animal ·
+1 Starter Tile each · 4 tile/token pairs in display · Nature Tokens in supply.
+
+ON YOUR TURN:
+  1. 4 identical tokens -> must wipe (repeatable).
+     3 identical tokens -> may wipe once.
+     Return wiped tokens to bag.
+  2. Optionally spend Nature Token(s): free choice of any tile + any token,
+     OR wipe any number of tokens.
+  3. Take a tile + token. Place tile adjacent to your environment (no
+     stacking, no moving). Place token on an empty tile showing that animal
+     (or return it to the bag). Keystone match -> +1 Nature Token.
+  4. Refill the empty display spots without shifting others.
+
+GAME END: when a taken tile cannot be replaced (20 turns each).
+
+SCORING: Wildlife cards + largest corridor per habitat (1/tile) + majority
+bonuses (solo: +2 for 7+; 2P: 2 / tie 1; 3–4P: 3 & 1, ties per Section 9.3) +
+1 per Nature Token. Tie-breaker: most Nature Tokens, then shared win.
+
+================================================================================
+                       © 2021 Alderac Entertainment Group
+                  Questions: https://alderac.com/customer-service
+================================================================================

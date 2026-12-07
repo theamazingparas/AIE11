@@ -61,7 +61,15 @@ def embed_texts(texts: list[str]) -> np.ndarray:
     result in np.array(). Print `response.usage` once — knowing what a corpus
     costs to embed is the number that decides architecture at scale.
     """
-    raise NotImplementedError("Write embed_texts() in retrieval_app/index.py")
+    response = client().embeddings.create(
+        model=EMBEDDING_MODEL,
+        input=texts
+    )
+    result = []
+    for embedding in response.data:
+        result.append(embedding.embedding)
+    print("usage is",response.usage)
+    return np.array(result)
 
 
 def cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
@@ -70,7 +78,8 @@ def cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
     Hint: the dot product, divided by the product of the two norms.
     NumPy has `np.dot` and `np.linalg.norm`.
     """
-    raise NotImplementedError("Write cosine_similarity() in retrieval_app/index.py")
+
+    return np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b))
 
 
 def build_index(chunks: list[str]) -> np.ndarray:
@@ -87,10 +96,11 @@ def build_index(chunks: list[str]) -> np.ndarray:
     Hint: this is mostly a call to embed_texts(). Notice that it happens once
     per process, and that a fresh process has no memory of the last one.
     """
-    raise NotImplementedError("Write build_index() in retrieval_app/index.py")
+
+    return embed_texts(chunks)
 
 
-def search(query: str, chunks: list[str], matrix: np.ndarray, k: int = 3) -> list[Hit]:
+def search(query: str, chunks: list[str], matrix: np.ndarray, k: int = 10) -> list[Hit]:
     """Find the k chunks most similar to the query.
 
     Args:
@@ -110,4 +120,28 @@ def search(query: str, chunks: list[str], matrix: np.ndarray, k: int = 3) -> lis
       - Read the signature again: it says "up to k". Nothing here forces you to
         return exactly k. That freedom is the whole of Step 4's threshold option.
     """
-    raise NotImplementedError("Write search() in retrieval_app/index.py")
+
+    # Generate embedding for query
+    query_embedding = embed_texts([query])[0]
+
+    similar_embeddings = []
+    # Generate a list of tuples for (score,index)
+    for i,v in enumerate(matrix):
+        score = cosine_similarity(query_embedding, v)
+        similar_embeddings.append((score,i))
+
+    # Sort the list with score
+    similar_embeddings=sorted(similar_embeddings,reverse=True)
+
+
+    result = []
+    # Generate hits for top k results
+    for i in range(0,k):
+        if i >= len(chunks):
+            break
+
+        (score,chunk_id) = similar_embeddings[i]
+        hit = Hit(chunk_id=chunk_id, text=chunks[chunk_id], score=score)
+        result.append(hit)
+        
+    return result
