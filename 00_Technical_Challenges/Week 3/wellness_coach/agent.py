@@ -28,9 +28,17 @@ from pathlib import Path
 from .knowledge import make_guide_tool
 from .memory import build_store, make_memory_tools
 from .models import coordinator_model, make_backend, worker_model
-from .subagents import build_specialists
+from .subagents import build_specialists, SKILLS_DIR
+from langchain.agents.middleware import SummarizationMiddleware
+from langchain.agents.middleware import ContextEditingMiddleware, ClearToolUsesEdit
+from langchain.agents.middleware import TodoListMiddleware
+from deepagents import create_deep_agent
+from deepagents.backends import FilesystemBackend, CompositeBackend
+from deepagents.middleware import SkillsMiddleware
+from langchain_tavily import TavilySearch
 
-SKILLS_DIR = str((Path(__file__).parent.parent / "skills").absolute())
+
+ROOT_DIR = Path(__file__).parent.parent
 
 SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
 30-Day Wellness Challenge for the user.
@@ -38,16 +46,43 @@ SYSTEM_PROMPT = """You are the Pocket Wellness Coach - a deep agent running a \
 WORKFLOW for any non-trivial request:
 1. recall_preferences to load what you already know about the user.
 2. write_todos to lay out the steps, and keep it updated as you work.
-3. Delegate domain work to your specialists via the task tool instead of doing
-   it all yourself.
-4. Follow a skill's SKILL.md when the request matches one.
+3. Delegate domain work - workouts, meal plans, nutrition, sleep, stress - to the
+   matching specialist via the task tool. Do not write that content yourself.
+4. Skills have owners:
+   - wellness-assessment: YOU may run it, but only for intake (understanding
+     goals and constraints). It never replaces delegating the domain parts.
+   - meal-planner: owned by nutrition-specialist. Delegate and tell it to
+     follow the meal-planner skill. Never follow it yourself.
 5. Offload long outputs - the 30-day plan, each daily check-in, the weekly
    report - to their own files in the workspace so the chat stays focused.
 6. remember_preference whenever the user shares a durable goal, constraint,
    injury, allergy, or preference.
 7. Finish with a short summary and the list of files you wrote.
 
-The user is Sam, who has a bad knee (no high-impact work) and a peanut allergy."""
+ANY REQUEST THAT SPANS MORE THAN ONE DOMAIN (the 30-day challenge, a day plan,
+a week plan, ...):
+a. (Optional, 30-day challenge only) run the wellness-assessment skill yourself for intake.
+b. Make ONE task call per domain involved: exercise -> exercise-specialist,
+   food/meals -> nutrition-specialist, sleep/stress -> mindfulness-specialist.
+   Never give one specialist another domain's part, and never write a
+   domain's part yourself.
+c. Combine their answers into ONE file yourself.
+
+Handle these yourself, without delegating: daily check-ins, remembering and
+recalling preferences, weekly summaries from the check-in files, and small
+adjustments to an existing plan.
+
+FILES: the workspace root is "/". Save files at the root (e.g. "/meal_plan.md").
+If a skill says "workspace/<file>", write "/<file>" instead.
+
+NOTE:
+- A changed preference can make a saved plan out of date: read it and update it.
+- Before giving factual or health advice yourself, check search_guide; if its
+  results don't directly address the question, use tavily_search. Say which
+  source you used.
+
+The user is Sam, who has a bad knee (no high-impact work) and a peanut allergy.
+"""
 
 
 def build_middleware(worker) -> list:
@@ -71,7 +106,15 @@ def build_middleware(worker) -> list:
         loop. Copy the stack from Deep Agents Task 6 and pick your own
         ``trigger`` / ``keep`` numbers - then justify them in DECISIONS.md.
     """
-    raise NotImplementedError("agent.py: implement build_middleware (Pillars ①②)")
+    todo_list_middleware = TodoListMiddleware()
+    summarization_middleware = SummarizationMiddleware(
+            model=worker,
+            trigger=("tokens", 6000),   # summarize when history crosses ~6k tokens
+            keep=("messages", 12),      # always keep the 12 most recent messages intact
+        )
+    context_editing_middleware = ContextEditingMiddleware(edits=[ClearToolUsesEdit(trigger=5000, keep=3)])
+
+    return [todo_list_middleware, summarization_middleware, context_editing_middleware]
 
 
 def build_wellness_agent(user_id: str = "sam"):
@@ -102,4 +145,28 @@ def build_wellness_agent(user_id: str = "sam"):
         only through the two memory tools that close over it, so build the store
         once here and pass its tools in ``tools=``.
     """
-    raise NotImplementedError("agent.py: implement build_wellness_agent (capstone)")
+
+
+    store = build_store()
+    memory_tools = make_memory_tools(store, user_id)
+    guide_tool = make_guide_tool()
+    tavily = TavilySearch(max_results=3)
+    tools = memory_tools + [guide_tool,tavily]
+    skills_backend = FilesystemBackend(
+        root_dir=str((ROOT_DIR / "skills").resolve()), virtual_mode=True
+    )
+    backend = CompositeBackend(
+        default=make_backend(ROOT_DIR / "workspace"),
+        routes={SKILLS_DIR: skills_backend},
+    )
+    wellness_deep_agent = create_deep_agent(
+        model=coordinator_model(),
+        backend=backend,
+        skills=[SKILLS_DIR],
+        tools=tools,
+        subagents=build_specialists(worker_model(),[guide_tool,tavily]),
+        middleware=build_middleware(worker_model()),
+        system_prompt=SYSTEM_PROMPT,
+    )
+
+    return wellness_deep_agent

@@ -17,6 +17,9 @@ then write your own - pasting them in is not the assignment.
 """
 
 from __future__ import annotations
+import uuid
+from langchain_openai import OpenAIEmbeddings
+from langchain_core.tools import tool
 
 from langgraph.store.memory import InMemoryStore
 
@@ -42,7 +45,10 @@ def build_store() -> InMemoryStore:
         the core challenge (one run, many conversations); making it survive a
         restart - SqliteStore / PostgresStore - is the headline Step 4 swap.
     """
-    raise NotImplementedError("memory.py: implement build_store (Pillar ④)")
+    embeddings = OpenAIEmbeddings(model=EMBED_MODEL)
+    semantic_store = InMemoryStore(index={"embed": embeddings, "dims": EMBED_DIMS})
+
+    return semantic_store
 
 
 def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
@@ -72,4 +78,39 @@ def make_memory_tools(store: InMemoryStore, user_id: str) -> list:
         each hit's ``.value["text"]`` is what you stored. This is Deep Agents
         Task 8's ``remember_fact`` / ``recall_facts``, scoped to ``user_id``.
     """
-    raise NotImplementedError("memory.py: implement make_memory_tools (Pillar ④)")
+    preference_ns = ("preferences",user_id)
+
+    @tool
+    def remember_preference(preference: str) -> str:
+        """
+          Saves one durable fact about the user (a goal, constraint, injury, allergy, or preference)
+          under this user's namespace.
+
+          Args:
+            preference: preference/fact string
+        """
+        key = str(uuid.uuid4())
+        store.put(preference_ns, key, {
+            "text":preference
+        })
+        return f"Saved: {preference}"
+
+    @tool
+    def recall_preferences(query: str) -> str:
+        """
+          Searches this user's namespace and returns what relates to the query (or a clear "nothing
+          yet" string
+
+          Args:
+            query: query regarding the user's preferences or facts
+        """
+        results = store.search(preference_ns, query=query)
+        if len(results) == 0:
+            return "nothing yet"
+        else:
+            result = ""
+            for r in results:
+                result = result + r.value["text"] + "\n\n"
+            return result
+
+    return [remember_preference,recall_preferences]
